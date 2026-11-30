@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:08:40.891317Z",
+  "generated_at": "2026-11-30T00:39:53.922509Z",
   "symbol_count": 58,
   "symbols": [
     {
@@ -116,33 +116,33 @@
       "symbol": "NQ=F",
       "category": "Market bull/bear indicator",
       "price": {
-        "close": 26765.0,
-        "open": 26068.5,
-        "high": 26868.75,
-        "low": 25997.5,
-        "volume": 628138
+        "close": 26966.5,
+        "open": 26824.75,
+        "high": 26997.5,
+        "low": 26768.25,
+        "volume": 21874
       },
       "moving_averages": {
-        "sma_20": 27444.925,
-        "sma_50": 29234.725,
+        "sma_20": 27366.1,
+        "sma_50": 29175.02,
         "sma_200": NaN,
-        "ema_12": 27001.734705409966,
-        "ema_26": 27788.06633075172
+        "ema_12": 26996.31398150074,
+        "ema_26": 27727.209565510853
       },
       "momentum": {
-        "rsi_14": 41.02949899353315,
-        "macd": -786.3316253417543,
-        "macd_signal": -731.8075088386418,
-        "macd_histogram": -54.52411650311251,
+        "rsi_14": 42.96435588305117,
+        "macd": -730.8955840101116,
+        "macd_signal": -731.6251238729358,
+        "macd_histogram": 0.7295398628241401,
         "stochastic_k": null,
         "stochastic_d": null
       },
       "volatility": {
         "atr_14": NaN,
-        "bb_upper": 29105.878642489806,
-        "bb_middle": 27444.925,
-        "bb_lower": 25783.971357510192,
-        "volatility_20d": 2.548035134219327
+        "bb_upper": 28959.378957056844,
+        "bb_middle": 27366.1,
+        "bb_lower": 25772.821042943153,
+        "volatility_20d": 2.4610254497661326
       },
       "trend": {
         "adx": NaN,
@@ -150,15 +150,15 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 2.701354514408494,
-        "roc_5d": 0.6193550812492399,
-        "roc_20d": -9.459173749418582,
-        "momentum_10": -1619.5
+        "roc_1d": 0.7528488697926328,
+        "roc_5d": 2.238777676675774,
+        "roc_20d": -5.523245629401252,
+        "momentum_10": -872.5
       },
       "signals": {
         "golden_cross": false,
         "death_cross": false,
-        "macd_bullish_cross": false,
+        "macd_bullish_cross": true,
         "macd_bearish_cross": false,
         "rsi_overbought": false,
         "rsi_oversold": false,
