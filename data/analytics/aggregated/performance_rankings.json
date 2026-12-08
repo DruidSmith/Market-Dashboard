@@ -1,13 +1,17 @@
 {
-  "generated_at": "2026-12-07T14:04:21.021200Z",
+  "generated_at": "2026-12-08T03:44:51.739983Z",
   "top_gainers_1d": [
     {
       "symbol": "^VIX",
-      "roc_1d": 17.388955314311637
+      "roc_1d": 7.337333396354184
     },
     {
       "symbol": "IONQ",
       "roc_1d": 3.233253324535146
+    },
+    {
+      "symbol": "MSFT",
+      "roc_1d": 1.9044460720486045
     },
     {
       "symbol": "ETH-USD",
@@ -16,10 +20,6 @@
     {
       "symbol": "AXON",
       "roc_1d": 1.824943735965734
-    },
-    {
-      "symbol": "GLD",
-      "roc_1d": 1.1930448195873744
     }
   ],
   "top_losers_1d": [
@@ -32,38 +32,38 @@
       "roc_1d": -9.33977327122728
     },
     {
-      "symbol": "AMD",
-      "roc_1d": -8.011332629347978
-    },
-    {
       "symbol": "AVGO",
       "roc_1d": -7.81794784534342
     },
     {
+      "symbol": "LRCX",
+      "roc_1d": -6.845549575366727
+    },
+    {
       "symbol": "NVDA",
-      "roc_1d": -7.810326886882891
+      "roc_1d": -5.720050847241498
     }
   ],
   "top_gainers_5d": [
     {
-      "symbol": "VOO",
-      "roc_5d": NaN
-    },
-    {
-      "symbol": "INTC",
-      "roc_5d": NaN
-    },
-    {
-      "symbol": "TEM",
-      "roc_5d": 12.842068189538946
-    },
-    {
-      "symbol": "AMD",
-      "roc_5d": NaN
-    },
-    {
       "symbol": "LRCX",
       "roc_5d": NaN
+    },
+    {
+      "symbol": "ASML",
+      "roc_5d": NaN
+    },
+    {
+      "symbol": "IONQ",
+      "roc_5d": 43.211851441293334
+    },
+    {
+      "symbol": "CRWD",
+      "roc_5d": 21.58839781237296
+    },
+    {
+      "symbol": "QUBT",
+      "roc_5d": 16.563151208520587
     }
   ],
   "top_gainers_20d": [
@@ -72,20 +72,20 @@
       "roc_20d": 22.615918186805374
     },
     {
+      "symbol": "ITA",
+      "roc_20d": 7.429155062765802
+    },
+    {
       "symbol": "TSM",
       "roc_20d": NaN
     },
     {
-      "symbol": "AMD",
-      "roc_20d": 7.861785323252879
-    },
-    {
-      "symbol": "LRCX",
-      "roc_20d": 6.101513627408872
-    },
-    {
       "symbol": "SPLV",
       "roc_20d": NaN
+    },
+    {
+      "symbol": "^VIX",
+      "roc_20d": 16.767068974877674
     }
   ],
   "most_overbought": [
@@ -112,6 +112,10 @@
   ],
   "most_oversold": [
     {
+      "symbol": "SOXX",
+      "rsi_14": 21.389821437089083
+    },
+    {
       "symbol": "ITA",
       "rsi_14": 21.663217585185564
     },
@@ -120,16 +124,12 @@
       "rsi_14": 21.92374734567173
     },
     {
-      "symbol": "SOXX",
-      "rsi_14": 22.24134843961933
+      "symbol": "ETH-USD",
+      "rsi_14": 29.449641413266804
     },
     {
       "symbol": "MSFT",
-      "rsi_14": 25.55769804765147
-    },
-    {
-      "symbol": "ETH-USD",
-      "rsi_14": 29.449641413266804
+      "rsi_14": 31.62137485313039
     }
   ],
   "highest_volatility": [
@@ -143,7 +143,7 @@
     },
     {
       "symbol": "NQ=F",
-      "volatility_20d": 1.7589431670605749
+      "volatility_20d": 1.6059787111967336
     },
     {
       "symbol": "VYM",
