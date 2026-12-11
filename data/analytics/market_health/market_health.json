@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T20:05:14.835134Z",
+  "timestamp": "2026-12-11T10:34:30.938288Z",
   "risk_score": 3,
   "max_score": 10,
   "overall_status": "WARNING",
@@ -8,9 +8,15 @@
     "\ud83d\udd34 CRITICAL: 30Y yield exceeds 4.5%"
   ],
   "indicators": {
-    "sp500_pe": null,
+    "sp500_pe": {
+      "value": 21.341236,
+      "threshold": 30,
+      "status": "normal",
+      "signal": "NORMAL",
+      "interpretation": "P/E of 21.3 below historical crash threshold of 30"
+    },
     "treasury_30y": {
-      "value": 5.300999641418457,
+      "value": 5.302999973297119,
       "threshold": 4.5,
       "status": "danger",
       "signal": "SHIFT TO FIXED INCOME",

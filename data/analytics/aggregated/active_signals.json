@@ -1,27 +1,39 @@
 {
-  "generated_at": "2026-12-10T20:05:14.327421Z",
+  "generated_at": "2026-12-11T10:34:30.769803Z",
   "golden_crosses": [],
   "death_crosses": [],
   "macd_bullish_crosses": [
     {
       "symbol": "AVGO",
       "macd": -4.424798867815753
+    },
+    {
+      "symbol": "^VIX",
+      "macd": 0.6314015693878723
     }
   ],
   "macd_bearish_crosses": [
     {
       "symbol": "SPY",
       "macd": -8.931518915250876
+    },
+    {
+      "symbol": "NQ=F",
+      "macd": -489.7877358456535
+    },
+    {
+      "symbol": "VOO",
+      "macd": -8.100996721554225
     }
   ],
   "rsi_overbought": [
     {
-      "symbol": "MA",
-      "rsi": 71.19203309145371
-    },
-    {
       "symbol": "SCHD",
       "rsi": 71.39043651873814
+    },
+    {
+      "symbol": "MA",
+      "rsi": 71.19203309145371
     }
   ],
   "rsi_oversold": [
@@ -34,8 +46,16 @@
       "rsi": 24.73892394081186
     },
     {
+      "symbol": "VOO",
+      "rsi": 29.802453432881407
+    },
+    {
+      "symbol": "GOOGL",
+      "rsi": 27.921824779506963
+    },
+    {
       "symbol": "SOXX",
-      "rsi": 21.389821437089083
+      "rsi": 22.703877403887176
     }
   ],
   "high_volatility": [
@@ -45,11 +65,7 @@
     },
     {
       "symbol": "^VIX",
-      "volatility": 10.043601713363762
-    },
-    {
-      "symbol": "JEPI",
-      "volatility": 1.133307520785904
+      "volatility": 11.274371675222481
     },
     {
       "symbol": "ETH-USD",
@@ -58,6 +74,10 @@
     {
       "symbol": "SCHG",
       "volatility": 2.3410970530690305
+    },
+    {
+      "symbol": "JEPI",
+      "volatility": 1.133307520785904
     }
   ],
   "low_volatility": []
