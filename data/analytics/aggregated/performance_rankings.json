@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:48:24.669796Z",
+  "generated_at": "2026-12-16T16:58:07.920873Z",
   "top_gainers_1d": [
     {
       "symbol": "TSM",
@@ -14,22 +14,18 @@
       "roc_1d": 2.9004479101580216
     },
     {
-      "symbol": "TEM",
-      "roc_1d": 0.9165902969624717
+      "symbol": "GLD",
+      "roc_1d": 0.6289508237700359
     },
     {
-      "symbol": "INTC",
-      "roc_1d": 0.768523617966288
+      "symbol": "BND",
+      "roc_1d": 0.12631064967105754
     }
   ],
   "top_losers_1d": [
     {
       "symbol": "VDE",
       "roc_1d": -4.915830939968336
-    },
-    {
-      "symbol": "XLE",
-      "roc_1d": -4.806604914544977
     },
     {
       "symbol": "LRCX",
@@ -42,6 +38,10 @@
     {
       "symbol": "ASML",
       "roc_1d": -3.1634851250771923
+    },
+    {
+      "symbol": "^VIX",
+      "roc_1d": -2.84437523599661
     }
   ],
   "top_gainers_5d": [
@@ -68,14 +68,6 @@
   ],
   "top_gainers_20d": [
     {
-      "symbol": "NQ=F",
-      "roc_20d": -2.4754852172628405
-    },
-    {
-      "symbol": "FIX",
-      "roc_20d": -2.625676676030775
-    },
-    {
       "symbol": "TSM",
       "roc_20d": NaN
     },
@@ -86,6 +78,14 @@
     {
       "symbol": "NFLX",
       "roc_20d": NaN
+    },
+    {
+      "symbol": "QUBT",
+      "roc_20d": NaN
+    },
+    {
+      "symbol": "QQQ",
+      "roc_20d": -4.481611890422732
     }
   ],
   "most_overbought": [
@@ -106,11 +106,15 @@
       "rsi_14": 58.767902738270216
     },
     {
-      "symbol": "MA",
-      "rsi_14": 57.78708930434691
+      "symbol": "BND",
+      "rsi_14": 57.39715429751146
     }
   ],
   "most_oversold": [
+    {
+      "symbol": "JPM",
+      "rsi_14": 22.95635650939448
+    },
     {
       "symbol": "SOXX",
       "rsi_14": 24.820916664156613
@@ -126,10 +130,6 @@
     {
       "symbol": "MSFT",
       "rsi_14": 28.404157582315378
-    },
-    {
-      "symbol": "VOO",
-      "rsi_14": 28.55457015367368
     }
   ],
   "highest_volatility": [
