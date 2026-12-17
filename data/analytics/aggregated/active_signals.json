@@ -1,15 +1,35 @@
 {
-  "generated_at": "2026-12-17T16:52:51.207950Z",
+  "generated_at": "2026-12-17T21:02:13.368451Z",
   "golden_crosses": [],
   "death_crosses": [],
   "macd_bullish_crosses": [
+    {
+      "symbol": "TSM",
+      "macd": -15.249829604635295
+    },
+    {
+      "symbol": "CRWD",
+      "macd": 0.07210603219974132
+    },
+    {
+      "symbol": "MGK",
+      "macd": -1.5856053383635356
+    },
+    {
+      "symbol": "NVDA",
+      "macd": -16.19904172434707
+    },
+    {
+      "symbol": "VUG",
+      "macd": -1.557949672782641
+    },
     {
       "symbol": "EME",
       "macd": -6.24706120327312
     },
     {
-      "symbol": "NVDA",
-      "macd": -16.19904172434707
+      "symbol": "VGT",
+      "macd": -2.9510367930248407
     }
   ],
   "macd_bearish_crosses": [
@@ -21,12 +41,16 @@
   "rsi_overbought": [],
   "rsi_oversold": [
     {
-      "symbol": "BTC-USD",
-      "rsi": 28.470581242613633
-    },
-    {
       "symbol": "ITA",
       "rsi": 23.3680450449869
+    },
+    {
+      "symbol": "JPM",
+      "rsi": 22.95635650939448
+    },
+    {
+      "symbol": "BTC-USD",
+      "rsi": 28.470581242613633
     },
     {
       "symbol": "FENY",
@@ -35,20 +59,16 @@
     {
       "symbol": "VDE",
       "rsi": 26.563726546923036
-    },
-    {
-      "symbol": "JPM",
-      "rsi": 22.95635650939448
     }
   ],
   "high_volatility": [
     {
-      "symbol": "JEPI",
-      "volatility": 1.24099511740333
-    },
-    {
       "symbol": "BTC-USD",
       "volatility": 4.869863510588282
+    },
+    {
+      "symbol": "JEPI",
+      "volatility": 1.24099511740333
     }
   ],
   "low_volatility": []
