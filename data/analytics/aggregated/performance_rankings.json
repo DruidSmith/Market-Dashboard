@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-18T00:56:54.387665Z",
+  "generated_at": "2026-12-18T06:24:41.971233Z",
   "top_gainers_1d": [
+    {
+      "symbol": "VTIP",
+      "roc_1d": NaN
+    },
+    {
+      "symbol": "FSTA",
+      "roc_1d": NaN
+    },
     {
       "symbol": "IONQ",
       "roc_1d": 10.160160647508288
@@ -12,14 +20,6 @@
     {
       "symbol": "QUBT",
       "roc_1d": 7.346530674602758
-    },
-    {
-      "symbol": "TSM",
-      "roc_1d": 7.060590574644898
-    },
-    {
-      "symbol": "LRCX",
-      "roc_1d": 6.991401197130331
     }
   ],
   "top_losers_1d": [
@@ -28,12 +28,12 @@
       "roc_1d": -12.031975411331718
     },
     {
-      "symbol": "ITA",
-      "roc_1d": -1.5306787697014546
-    },
-    {
       "symbol": "GLD",
       "roc_1d": -1.1912860810761705
+    },
+    {
+      "symbol": "BND",
+      "roc_1d": -0.826556963564995
     },
     {
       "symbol": "VGK",
@@ -46,27 +46,39 @@
   ],
   "top_gainers_5d": [
     {
-      "symbol": "MU",
-      "roc_5d": 18.279158976038268
+      "symbol": "VTIP",
+      "roc_5d": NaN
     },
     {
       "symbol": "AVGO",
       "roc_5d": 14.00575220231639
     },
     {
+      "symbol": "FSTA",
+      "roc_5d": NaN
+    },
+    {
+      "symbol": "MU",
+      "roc_5d": 18.279158976038268
+    },
+    {
       "symbol": "ASML",
       "roc_5d": 12.030378133006824
-    },
-    {
-      "symbol": "LRCX",
-      "roc_5d": 11.202003484978151
-    },
-    {
-      "symbol": "TSM",
-      "roc_5d": 10.078329640279215
     }
   ],
   "top_gainers_20d": [
+    {
+      "symbol": "VTIP",
+      "roc_20d": NaN
+    },
+    {
+      "symbol": "FIX",
+      "roc_20d": 6.464078988139188
+    },
+    {
+      "symbol": "NQ=F",
+      "roc_20d": 3.5056061503181413
+    },
     {
       "symbol": "VYM",
       "roc_20d": NaN
@@ -74,21 +86,17 @@
     {
       "symbol": "AVGO",
       "roc_20d": NaN
-    },
-    {
-      "symbol": "XLE",
-      "roc_20d": NaN
-    },
-    {
-      "symbol": "GLD",
-      "roc_20d": NaN
-    },
-    {
-      "symbol": "BND",
-      "roc_20d": 0.9475295964081587
     }
   ],
   "most_overbought": [
+    {
+      "symbol": "AXON",
+      "rsi_14": 64.12578552037002
+    },
+    {
+      "symbol": "HWM",
+      "rsi_14": 62.268842166106054
+    },
     {
       "symbol": "META",
       "rsi_14": 62.016449659744545
@@ -100,24 +108,12 @@
     {
       "symbol": "PLTR",
       "rsi_14": 61.17202889709656
-    },
-    {
-      "symbol": "MU",
-      "rsi_14": 58.78548433702539
-    },
-    {
-      "symbol": "HWM",
-      "rsi_14": 58.545305388195956
     }
   ],
   "most_oversold": [
     {
       "symbol": "ITA",
-      "rsi_14": 23.3680450449869
-    },
-    {
-      "symbol": "VDE",
-      "rsi_14": 26.563726546923036
+      "rsi_14": 26.46442882502234
     },
     {
       "symbol": "BTC-USD",
@@ -130,9 +126,17 @@
     {
       "symbol": "VOO",
       "rsi_14": 31.594919060992666
+    },
+    {
+      "symbol": "ETH-USD",
+      "rsi_14": 31.831883626801044
     }
   ],
   "highest_volatility": [
+    {
+      "symbol": "VTIP",
+      "volatility_20d": NaN
+    },
     {
       "symbol": "FIX",
       "volatility_20d": 5.160022955216745
@@ -142,15 +146,11 @@
       "volatility_20d": 1.8272502955866594
     },
     {
-      "symbol": "ITA",
-      "volatility_20d": 1.8017237629898057
-    },
-    {
-      "symbol": "VTIP",
-      "volatility_20d": 0.10911243367184838
-    },
-    {
       "symbol": "VYM",
+      "volatility_20d": NaN
+    },
+    {
+      "symbol": "VOO",
       "volatility_20d": NaN
     }
   ]
