@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T18:10:56.708978Z",
+  "timestamp": "2026-12-22T23:29:39.211750Z",
   "risk_score": 3,
   "max_score": 10,
   "overall_status": "WARNING",
@@ -9,14 +9,14 @@
   ],
   "indicators": {
     "sp500_pe": {
-      "value": 22.032587,
+      "value": 22.105698,
       "threshold": 30,
       "status": "normal",
       "signal": "NORMAL",
-      "interpretation": "P/E of 22.0 below historical crash threshold of 30"
+      "interpretation": "P/E of 22.1 below historical crash threshold of 30"
     },
     "treasury_30y": {
-      "value": 5.406000137329102,
+      "value": 5.409999847412109,
       "threshold": 4.5,
       "status": "danger",
       "signal": "SHIFT TO FIXED INCOME",
