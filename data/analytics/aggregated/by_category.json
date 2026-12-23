@@ -1,371 +1,11 @@
 {
-  "generated_at": "2026-12-23T11:19:19.970012Z",
+  "generated_at": "2026-12-23T18:07:42.558974Z",
   "category_count": 15,
   "categories": [
-    {
-      "category": "Payments/Fintech",
-      "symbol_count": 2,
-      "symbols": [
-        {
-          "symbol": "MA",
-          "close": NaN,
-          "rsi_14": 56.933920136840584,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "V",
-          "close": NaN,
-          "rsi_14": 57.65485179375227,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        }
-      ]
-    },
-    {
-      "category": "Defense/Industrial Tech",
-      "symbol_count": 6,
-      "symbols": [
-        {
-          "symbol": "TEM",
-          "close": 71.22000122070312,
-          "rsi_14": 61.596267384543154,
-          "roc_1d": 5.183875622050316,
-          "roc_5d": 29.916091968580027,
-          "roc_20d": 31.79126575521476,
-          "volatility_20d": 5.636808937997759,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "FIX",
-          "close": 1217.4100341796875,
-          "rsi_14": 54.318439537192376,
-          "roc_1d": 0.0024667151386159603,
-          "roc_5d": 11.50996420239867,
-          "roc_20d": 16.781304823444355,
-          "volatility_20d": 4.816223735517592,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "AXON",
-          "close": NaN,
-          "rsi_14": 70.60954746252186,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "ITA",
-          "close": 74.66999816894531,
-          "rsi_14": 33.3555091716229,
-          "roc_1d": 1.9385640531676573,
-          "roc_5d": 2.7818635301530614,
-          "roc_20d": 12.845700823956175,
-          "volatility_20d": 1.655951186390263,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "EME",
-          "close": NaN,
-          "rsi_14": 58.223446004784755,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "HWM",
-          "close": NaN,
-          "rsi_14": 65.39313770608652,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        }
-      ]
-    },
-    {
-      "category": "AI bubble indicator",
-      "symbol_count": 18,
-      "symbols": [
-        {
-          "symbol": "META",
-          "close": 722.489990234375,
-          "rsi_14": 69.43844147025419,
-          "roc_1d": 1.225936632347957,
-          "roc_5d": 4.879693737524948,
-          "roc_20d": 28.822829262962756,
-          "volatility_20d": 3.6025697136242654,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "AAPL",
-          "close": 341.5400085449219,
-          "rsi_14": 53.455710812065064,
-          "roc_1d": -0.1374232353682281,
-          "roc_5d": NaN,
-          "roc_20d": -2.1599571208253288,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "MSFT",
-          "close": 457.2200012207031,
-          "rsi_14": 45.68696330175766,
-          "roc_1d": -0.33568936091632473,
-          "roc_5d": 8.274131510469074,
-          "roc_20d": -7.163451528791242,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "NFLX",
-          "close": 63.20000076293945,
-          "rsi_14": 52.12143053444371,
-          "roc_1d": 0.10295785718597017,
-          "roc_5d": NaN,
-          "roc_20d": 8.777973188914977,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "SOXX",
-          "close": 139.00950622558594,
-          "rsi_14": 33.7378183709594,
-          "roc_1d": -5.76904677358645,
-          "roc_5d": 8.262860462170195,
-          "roc_20d": -0.8632826876187938,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "AMZN",
-          "close": 269.6199951171875,
-          "rsi_14": 63.02938033799678,
-          "roc_1d": 1.9819918819873106,
-          "roc_5d": 5.88489443070217,
-          "roc_20d": 9.23749579304527,
-          "volatility_20d": 2.6240729830971996,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "AMD",
-          "close": 504.94000244140625,
-          "rsi_14": 59.46336500645346,
-          "roc_1d": -1.4464713744074986,
-          "roc_5d": 16.757231950458305,
-          "roc_20d": 18.98017979044486,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "VGT",
-          "close": NaN,
-          "rsi_14": 55.157612053000925,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "CRWD",
-          "close": 253.4600067138672,
-          "rsi_14": 47.334215113891176,
-          "roc_1d": -0.32639372141227696,
-          "roc_5d": NaN,
-          "roc_20d": 21.290139844606728,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "GOOGL",
-          "close": 288.07000732421875,
-          "rsi_14": 48.689135553146066,
-          "roc_1d": -0.7202909813595171,
-          "roc_5d": 9.711695657803322,
-          "roc_20d": 2.116271212880605,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "INTC",
-          "close": 59.20000076293945,
-          "rsi_14": 47.819915577411315,
-          "roc_1d": 1.726954331790509,
-          "roc_5d": 7.4995480134411485,
-          "roc_20d": 15.444622020623179,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "LRCX",
-          "close": 176.77999877929688,
-          "rsi_14": 38.740531885614025,
-          "roc_1d": -7.507981864131718,
-          "roc_5d": 3.217139235934452,
-          "roc_20d": -15.722729114804713,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "AVGO",
-          "close": 399.7900085449219,
-          "rsi_14": 69.80121633855451,
-          "roc_1d": 2.2350136874522253,
-          "roc_5d": 9.506760958329675,
-          "roc_20d": 31.33274325264386,
-          "volatility_20d": 4.783148901331719,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "ASML",
-          "close": 1338.6800537109375,
-          "rsi_14": 46.30712090602916,
-          "roc_1d": -4.9610951593060175,
-          "roc_5d": 5.242970777173661,
-          "roc_20d": -3.2591867660392237,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "MU",
-          "close": 766.161376953125,
-          "rsi_14": 50.66862220419429,
-          "roc_1d": -4.2298278808593714,
-          "roc_5d": 3.081205350294791,
-          "roc_20d": 8.260755085163307,
-          "volatility_20d": 5.900100971977384,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "NVDA",
-          "close": 141.44000244140625,
-          "rsi_14": 50.463018599371466,
-          "roc_1d": 1.5435488971966782,
-          "roc_5d": 9.507586273706004,
-          "roc_20d": 12.674264173364547,
-          "volatility_20d": 8.529178267292219,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "PLTR",
-          "close": 204.8000030517578,
-          "rsi_14": 66.54218221726042,
-          "roc_1d": -1.081911856169404,
-          "roc_5d": 15.082038281244436,
-          "roc_20d": 28.51405764769719,
-          "volatility_20d": 3.0853045961875476,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "TSM",
-          "close": 347.0899963378906,
-          "rsi_14": 45.589195285563044,
-          "roc_1d": -3.058320842838824,
-          "roc_5d": NaN,
-          "roc_20d": -4.540706680000617,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        }
-      ]
-    },
-    {
-      "category": "Low Volatility/Defensive",
-      "symbol_count": 1,
-      "symbols": [
-        {
-          "symbol": "SPLV",
-          "close": 75.11000061035156,
-          "rsi_14": 48.55111496791717,
-          "roc_1d": 0.7106446316500259,
-          "roc_5d": NaN,
-          "roc_20d": -1.957968917960462,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        }
-      ]
-    },
-    {
-      "category": "Dividend Growth",
-      "symbol_count": 5,
-      "symbols": [
-        {
-          "symbol": "VYM",
-          "close": NaN,
-          "rsi_14": 53.79163964479466,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "DGRO",
-          "close": NaN,
-          "rsi_14": 43.03676934659088,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "SCHD",
-          "close": NaN,
-          "rsi_14": 43.960013722838255,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "SCHG",
-          "close": NaN,
-          "rsi_14": 56.066295995124406,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "VIG",
-          "close": NaN,
-          "rsi_14": 48.93535718815039,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        }
-      ]
-    },
     {
       "category": "Market bull/bear indicator",
       "symbol_count": 8,
       "symbols": [
-        {
-          "symbol": "VOO",
-          "close": 667.6799926757812,
-          "rsi_14": 48.75934108694035,
-          "roc_1d": -0.7167297136384754,
-          "roc_5d": 5.47533602020942,
-          "roc_20d": 0.5678510165156414,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
         {
           "symbol": "VUG",
           "close": 82.12000274658203,
@@ -373,26 +13,6 @@
           "roc_1d": -1.1317058026020455,
           "roc_5d": NaN,
           "roc_20d": 1.5708154563137677,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "JEPI",
-          "close": NaN,
-          "rsi_14": 52.590657301238004,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "MGK",
-          "close": 83.86000061035156,
-          "rsi_14": 46.45476055653137,
-          "roc_1d": -1.271487873807986,
-          "roc_5d": NaN,
-          "roc_20d": 2.0442933790911333,
           "volatility_20d": NaN,
           "price_above_sma_200": false
         },
@@ -417,13 +37,13 @@
           "price_above_sma_200": false
         },
         {
-          "symbol": "NQ=F",
-          "close": 27651.25,
-          "rsi_14": 53.258429891540885,
-          "roc_1d": -1.8676248780055027,
-          "roc_5d": 5.342108270791268,
-          "roc_20d": 6.102029853037094,
-          "volatility_20d": 1.829409719217093,
+          "symbol": "JEPI",
+          "close": NaN,
+          "rsi_14": 52.590657301238004,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
           "price_above_sma_200": false
         },
         {
@@ -435,17 +55,47 @@
           "roc_20d": 11.429037165288447,
           "volatility_20d": 2.5015212439977867,
           "price_above_sma_200": false
+        },
+        {
+          "symbol": "MGK",
+          "close": 83.86000061035156,
+          "rsi_14": 46.45476055653137,
+          "roc_1d": -1.271487873807986,
+          "roc_5d": NaN,
+          "roc_20d": 2.0442933790911333,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "NQ=F",
+          "close": 27651.25,
+          "rsi_14": 53.258429891540885,
+          "roc_1d": -1.8676248780055027,
+          "roc_5d": 5.342108270791268,
+          "roc_20d": 6.102029853037094,
+          "volatility_20d": 1.829409719217093,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "VOO",
+          "close": 667.6799926757812,
+          "rsi_14": 48.75934108694035,
+          "roc_1d": -0.7167297136384754,
+          "roc_5d": 5.47533602020942,
+          "roc_20d": 0.5678510165156414,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
         }
       ]
     },
     {
-      "category": "International Equity",
-      "symbol_count": 3,
+      "category": "Dividend Growth",
+      "symbol_count": 5,
       "symbols": [
         {
-          "symbol": "VWO",
+          "symbol": "VIG",
           "close": NaN,
-          "rsi_14": 44.98469712480209,
+          "rsi_14": 48.93535718815039,
           "roc_1d": NaN,
           "roc_5d": NaN,
           "roc_20d": NaN,
@@ -453,19 +103,39 @@
           "price_above_sma_200": false
         },
         {
-          "symbol": "VGK",
-          "close": 83.54000091552734,
-          "rsi_14": 44.494237097551355,
-          "roc_1d": 1.1135295792317867,
-          "roc_5d": 0.17987951430242788,
-          "roc_20d": 1.1257720594414877,
-          "volatility_20d": 1.283408735038867,
+          "symbol": "SCHD",
+          "close": NaN,
+          "rsi_14": 43.960013722838255,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
           "price_above_sma_200": false
         },
         {
-          "symbol": "VEA",
+          "symbol": "DGRO",
           "close": NaN,
-          "rsi_14": 42.55694033707068,
+          "rsi_14": 43.03676934659088,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "VYM",
+          "close": NaN,
+          "rsi_14": 53.79163964479466,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "SCHG",
+          "close": NaN,
+          "rsi_14": 56.066295995124406,
           "roc_1d": NaN,
           "roc_5d": NaN,
           "roc_20d": NaN,
@@ -479,33 +149,99 @@
       "symbol_count": 3,
       "symbols": [
         {
+          "symbol": "VDC",
+          "close": 241.41000366210938,
+          "rsi_14": 45.02312685253516,
+          "roc_1d": 1.1056662656151461,
+          "roc_5d": 1.4481243212658645,
+          "roc_20d": -2.3264281901617,
+          "volatility_20d": 0.969742440661795,
+          "price_above_sma_200": false
+        },
+        {
           "symbol": "FSTA",
-          "close": 55.68000030517578,
-          "rsi_14": 32.76181769029132,
-          "roc_1d": -0.9252677058797842,
-          "roc_5d": -1.8162560323138677,
-          "roc_20d": -3.4506639967974317,
+          "close": 56.31999969482422,
+          "rsi_14": 40.40772003939368,
+          "roc_1d": 1.1494241848790887,
+          "roc_5d": 0.6253322610106249,
+          "roc_20d": -2.273123978850311,
           "volatility_20d": NaN,
           "price_above_sma_200": false
         },
         {
           "symbol": "XLP",
-          "close": 87.26000213623047,
-          "rsi_14": 37.951153735269436,
-          "roc_1d": -2.1090388897133994,
-          "roc_5d": -2.010107640857639,
-          "roc_20d": -3.5374717893308705,
-          "volatility_20d": 1.0263857541741026,
+          "close": 88.30500030517578,
+          "rsi_14": 43.65722823545632,
+          "roc_1d": 1.1975683513207658,
+          "roc_5d": 0.46074945650329546,
+          "roc_20d": -2.2958586095373157,
+          "volatility_20d": 1.0713836188410681,
+          "price_above_sma_200": false
+        }
+      ]
+    },
+    {
+      "category": "Defense/Industrial Tech",
+      "symbol_count": 6,
+      "symbols": [
+        {
+          "symbol": "EME",
+          "close": NaN,
+          "rsi_14": 58.223446004784755,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
           "price_above_sma_200": false
         },
         {
-          "symbol": "VDC",
-          "close": 238.77000427246094,
-          "rsi_14": 39.442815225145516,
-          "roc_1d": -0.921200535333444,
-          "roc_5d": -0.9517048736310652,
-          "roc_20d": -3.3711054736134116,
-          "volatility_20d": 0.927432661583822,
+          "symbol": "HWM",
+          "close": NaN,
+          "rsi_14": 65.39313770608652,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "TEM",
+          "close": 66.16999816894531,
+          "rsi_14": 54.07815278991826,
+          "roc_1d": -7.090709021624974,
+          "roc_5d": 20.506280008784007,
+          "roc_20d": 16.00630628835178,
+          "volatility_20d": 5.867552999043921,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "AXON",
+          "close": NaN,
+          "rsi_14": 70.60954746252186,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "ITA",
+          "close": 74.94560241699219,
+          "rsi_14": 33.95874718594675,
+          "roc_1d": 0.3690963637407618,
+          "roc_5d": 5.245897178131087,
+          "roc_20d": 9.441586949636083,
+          "volatility_20d": 1.5118554316697637,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "FIX",
+          "close": 1181.25,
+          "rsi_14": 50.66844500407553,
+          "roc_1d": -2.9702428240664824,
+          "roc_5d": 6.981774691526921,
+          "roc_20d": 1.961103305791223,
+          "volatility_20d": 4.234456128203498,
           "price_above_sma_200": false
         }
       ]
@@ -514,6 +250,16 @@
       "category": "Energy Sector",
       "symbol_count": 3,
       "symbols": [
+        {
+          "symbol": "VDE",
+          "close": NaN,
+          "rsi_14": 46.47579359235195,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
         {
           "symbol": "XLE",
           "close": NaN,
@@ -533,40 +279,206 @@
           "roc_20d": NaN,
           "volatility_20d": NaN,
           "price_above_sma_200": false
-        },
+        }
+      ]
+    },
+    {
+      "category": "AI bubble indicator",
+      "symbol_count": 18,
+      "symbols": [
         {
-          "symbol": "VDE",
+          "symbol": "VGT",
           "close": NaN,
-          "rsi_14": 46.47579359235195,
+          "rsi_14": 55.157612053000925,
           "roc_1d": NaN,
           "roc_5d": NaN,
           "roc_20d": NaN,
           "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "AMZN",
+          "close": 269.6199951171875,
+          "rsi_14": 63.02938033799678,
+          "roc_1d": 1.9819918819873106,
+          "roc_5d": 5.88489443070217,
+          "roc_20d": 9.23749579304527,
+          "volatility_20d": 2.6240729830971996,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "GOOGL",
+          "close": 288.07000732421875,
+          "rsi_14": 48.689135553146066,
+          "roc_1d": -0.7202909813595171,
+          "roc_5d": 9.711695657803322,
+          "roc_20d": 2.116271212880605,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "NFLX",
+          "close": 63.20000076293945,
+          "rsi_14": 52.12143053444371,
+          "roc_1d": 0.10295785718597017,
+          "roc_5d": NaN,
+          "roc_20d": 8.777973188914977,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "TSM",
+          "close": 347.0899963378906,
+          "rsi_14": 45.589195285563044,
+          "roc_1d": -3.058320842838824,
+          "roc_5d": NaN,
+          "roc_20d": -4.540706680000617,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "AVGO",
+          "close": 399.7900085449219,
+          "rsi_14": 69.80121633855451,
+          "roc_1d": 2.2350136874522253,
+          "roc_5d": 9.506760958329675,
+          "roc_20d": 31.33274325264386,
+          "volatility_20d": 4.783148901331719,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "NVDA",
+          "close": 141.44000244140625,
+          "rsi_14": 50.463018599371466,
+          "roc_1d": 1.5435488971966782,
+          "roc_5d": 9.507586273706004,
+          "roc_20d": 12.674264173364547,
+          "volatility_20d": 8.529178267292219,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "INTC",
+          "close": 59.20000076293945,
+          "rsi_14": 47.819915577411315,
+          "roc_1d": 1.726954331790509,
+          "roc_5d": 7.4995480134411485,
+          "roc_20d": 15.444622020623179,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "ASML",
+          "close": 1338.6800537109375,
+          "rsi_14": 46.30712090602916,
+          "roc_1d": -4.9610951593060175,
+          "roc_5d": 5.242970777173661,
+          "roc_20d": -3.2591867660392237,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "MSFT",
+          "close": 457.2200012207031,
+          "rsi_14": 45.68696330175766,
+          "roc_1d": -0.33568936091632473,
+          "roc_5d": 8.274131510469074,
+          "roc_20d": -7.163451528791242,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "PLTR",
+          "close": 204.8000030517578,
+          "rsi_14": 66.54218221726042,
+          "roc_1d": -1.081911856169404,
+          "roc_5d": 15.082038281244436,
+          "roc_20d": 28.51405764769719,
+          "volatility_20d": 3.0853045961875476,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "SOXX",
+          "close": 139.00950622558594,
+          "rsi_14": 33.7378183709594,
+          "roc_1d": -5.76904677358645,
+          "roc_5d": 8.262860462170195,
+          "roc_20d": -0.8632826876187938,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "AMD",
+          "close": 504.94000244140625,
+          "rsi_14": 59.46336500645346,
+          "roc_1d": -1.4464713744074986,
+          "roc_5d": 16.757231950458305,
+          "roc_20d": 18.98017979044486,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "MU",
+          "close": 766.161376953125,
+          "rsi_14": 50.66862220419429,
+          "roc_1d": -4.2298278808593714,
+          "roc_5d": 3.081205350294791,
+          "roc_20d": 8.260755085163307,
+          "volatility_20d": 5.900100971977384,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "LRCX",
+          "close": 176.77999877929688,
+          "rsi_14": 38.740531885614025,
+          "roc_1d": -7.507981864131718,
+          "roc_5d": 3.217139235934452,
+          "roc_20d": -15.722729114804713,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "CRWD",
+          "close": 253.4600067138672,
+          "rsi_14": 47.334215113891176,
+          "roc_1d": -0.32639372141227696,
+          "roc_5d": NaN,
+          "roc_20d": 21.290139844606728,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "AAPL",
+          "close": 341.5400085449219,
+          "rsi_14": 53.455710812065064,
+          "roc_1d": -0.1374232353682281,
+          "roc_5d": NaN,
+          "roc_20d": -2.1599571208253288,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "META",
+          "close": 722.489990234375,
+          "rsi_14": 69.43844147025419,
+          "roc_1d": 1.225936632347957,
+          "roc_5d": 4.879693737524948,
+          "roc_20d": 28.822829262962756,
+          "volatility_20d": 3.6025697136242654,
           "price_above_sma_200": false
         }
       ]
     },
     {
-      "category": "Fixed Income",
-      "symbol_count": 2,
+      "category": "Low Volatility/Defensive",
+      "symbol_count": 1,
       "symbols": [
         {
-          "symbol": "VTIP",
-          "close": NaN,
-          "rsi_14": 50.35327014860919,
-          "roc_1d": NaN,
+          "symbol": "SPLV",
+          "close": 75.11000061035156,
+          "rsi_14": 48.55111496791717,
+          "roc_1d": 0.7106446316500259,
           "roc_5d": NaN,
-          "roc_20d": NaN,
-          "volatility_20d": NaN,
-          "price_above_sma_200": false
-        },
-        {
-          "symbol": "BND",
-          "close": NaN,
-          "rsi_14": 42.02519201872131,
-          "roc_1d": NaN,
-          "roc_5d": NaN,
-          "roc_20d": NaN,
+          "roc_20d": -1.957968917960462,
           "volatility_20d": NaN,
           "price_above_sma_200": false
         }
@@ -599,27 +511,115 @@
       ]
     },
     {
+      "category": "International Equity",
+      "symbol_count": 3,
+      "symbols": [
+        {
+          "symbol": "VEA",
+          "close": NaN,
+          "rsi_14": 42.55694033707068,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "VWO",
+          "close": NaN,
+          "rsi_14": 44.98469712480209,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "VGK",
+          "close": 84.42500305175781,
+          "rsi_14": 48.99514699787405,
+          "roc_1d": 1.0593753010912144,
+          "roc_5d": 2.2961399497031243,
+          "roc_20d": -0.1478415085608975,
+          "volatility_20d": 1.1917342679368426,
+          "price_above_sma_200": false
+        }
+      ]
+    },
+    {
       "category": "Crypto indicator",
       "symbol_count": 2,
       "symbols": [
         {
-          "symbol": "BTC-USD",
-          "close": 45542.87890625,
-          "rsi_14": 36.17176255046573,
-          "roc_1d": 1.2416739652167053,
-          "roc_5d": 1.6713498308846164,
-          "roc_20d": -23.68604275252596,
-          "volatility_20d": 5.20953476829219,
+          "symbol": "ETH-USD",
+          "close": 1512.1400146484375,
+          "rsi_14": 47.21965280375137,
+          "roc_1d": 2.495039055004833,
+          "roc_5d": 5.8343470402917985,
+          "roc_20d": -6.13393571526375,
+          "volatility_20d": 4.576023907756835,
           "price_above_sma_200": false
         },
         {
-          "symbol": "ETH-USD",
-          "close": 1475.3299560546875,
-          "rsi_14": 43.64527702526786,
-          "roc_1d": -0.6962492772566331,
-          "roc_5d": 5.9581836170290225,
-          "roc_20d": -11.564747256516828,
-          "volatility_20d": 4.583348192940122,
+          "symbol": "BTC-USD",
+          "close": 46806.03125,
+          "rsi_14": 40.471717260314314,
+          "roc_1d": 2.7735452261377747,
+          "roc_5d": 6.410521462302521,
+          "roc_20d": -11.286502756984119,
+          "volatility_20d": 4.66432853362129,
+          "price_above_sma_200": false
+        }
+      ]
+    },
+    {
+      "category": "Fixed Income",
+      "symbol_count": 2,
+      "symbols": [
+        {
+          "symbol": "VTIP",
+          "close": NaN,
+          "rsi_14": 50.35327014860919,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "BND",
+          "close": NaN,
+          "rsi_14": 42.02519201872131,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        }
+      ]
+    },
+    {
+      "category": "Payments/Fintech",
+      "symbol_count": 2,
+      "symbols": [
+        {
+          "symbol": "MA",
+          "close": NaN,
+          "rsi_14": 56.933920136840584,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
+          "price_above_sma_200": false
+        },
+        {
+          "symbol": "V",
+          "close": NaN,
+          "rsi_14": 57.65485179375227,
+          "roc_1d": NaN,
+          "roc_5d": NaN,
+          "roc_20d": NaN,
+          "volatility_20d": NaN,
           "price_above_sma_200": false
         }
       ]
@@ -630,12 +630,12 @@
       "symbols": [
         {
           "symbol": "GLD",
-          "close": 331.2900085449219,
-          "rsi_14": 42.90153236459743,
-          "roc_1d": -0.8084019786217089,
-          "roc_5d": -1.2136143202576832,
-          "roc_20d": 2.607864947214522,
-          "volatility_20d": 2.2055849560585763,
+          "close": 329.8699951171875,
+          "rsi_14": 42.00278704738063,
+          "roc_1d": -0.4286315286027742,
+          "roc_5d": -2.7305191614716673,
+          "roc_20d": -0.9458873342149565,
+          "volatility_20d": 2.0922745296785656,
           "price_above_sma_200": false
         }
       ]
