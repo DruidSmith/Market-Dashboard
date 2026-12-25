@@ -1,579 +1,29 @@
 {
-  "generated_at": "2026-12-25T17:21:16.168575Z",
+  "generated_at": "2026-12-25T22:07:16.303930Z",
   "symbol_count": 58,
   "symbols": [
-    {
-      "symbol": "MA",
-      "category": "Payments/Fintech",
-      "price": {
-        "close": 683.52001953125,
-        "open": 675.780029296875,
-        "high": 684.2506103515625,
-        "low": 675.6849975585938,
-        "volume": 650680
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 663.2271798672343,
-        "ema_26": 657.0064305397101
-      },
-      "momentum": {
-        "rsi_14": 62.429902470005764,
-        "macd": 6.220749327524231,
-        "macd_signal": 5.56521414418942,
-        "macd_histogram": 0.6555351833348118,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 1.5073472960873469,
-        "roc_5d": 5.845734372648925,
-        "roc_20d": 3.5683515725776216,
-        "momentum_10": 20.17999267578125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": true,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "TEM",
-      "category": "Defense/Industrial Tech",
-      "price": {
-        "close": 66.56999969482422,
-        "open": 67.3499984741211,
-        "high": 67.87999725341797,
-        "low": 66.33000183105469,
-        "volume": 1575100
-      },
-      "moving_averages": {
-        "sma_20": 61.860999488830565,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 64.20681321219696,
-        "ema_26": 63.746241060044
-      },
-      "momentum": {
-        "rsi_14": 54.37738298488317,
-        "macd": 0.4605721521529631,
-        "macd_signal": -0.9508664102618841,
-        "macd_histogram": 1.411438562414847,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 71.62829984331293,
-        "bb_middle": 61.860999488830565,
-        "bb_lower": 52.0936991343482,
-        "volatility_20d": 5.343939359979545
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.6045058741842801,
-        "roc_5d": 1.185588643323432,
-        "roc_20d": 30.31222646152154,
-        "momentum_10": 12.020000457763672
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "META",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 736.8900146484375,
-        "open": 731.77001953125,
-        "high": 744.6400146484375,
-        "low": 729.510009765625,
-        "volume": 5385100
-      },
-      "moving_averages": {
-        "sma_20": 673.4752410888672,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 700.6384471973462,
-        "ema_26": 675.9937872069966
-      },
-      "momentum": {
-        "rsi_14": 71.29909028638971,
-        "macd": 24.644659990349624,
-        "macd_signal": 15.775087678834527,
-        "macd_histogram": 8.869572311515096,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 747.7843216442494,
-        "bb_middle": 673.4752410888672,
-        "bb_lower": 599.1661605334849,
-        "volatility_20d": 3.198926291778467
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.9134294066060589,
-        "roc_5d": 4.701623675674549,
-        "roc_20d": 29.07740470854534,
-        "momentum_10": 90.71002197265625
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": true,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "SPLV",
-      "category": "Low Volatility/Defensive",
-      "price": {
-        "close": 75.54000091552734,
-        "open": 75.29000091552734,
-        "high": 75.58000183105469,
-        "low": 75.2699966430664,
-        "volume": 1254800
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 75.41932427850452,
-        "ema_26": 75.96752898822352
-      },
-      "momentum": {
-        "rsi_14": 52.4900796998732,
-        "macd": -0.5482047097190019,
-        "macd_signal": -0.3633547397204592,
-        "macd_histogram": -0.18484996999854275,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.5724940775949428,
-        "roc_5d": 2.845478630527265,
-        "roc_20d": -2.3904877745335007,
-        "momentum_10": -1.5199966430664062
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "VYM",
-      "category": "Dividend Growth",
-      "price": {
-        "close": 161.08999633789062,
-        "open": 160.44000244140625,
-        "high": 161.3699951171875,
-        "low": 160.25010681152344,
-        "volume": 675342
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 158.26943135092782,
-        "ema_26": 158.76647474443894
-      },
-      "momentum": {
-        "rsi_14": 57.23583828383503,
-        "macd": -0.49704339351112026,
-        "macd_signal": -0.9480350775998785,
-        "macd_histogram": 0.4509916840887582,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.693837129638375,
-        "roc_5d": 2.66394275586308,
-        "roc_20d": 1.723917477277781,
-        "momentum_10": 4.4499969482421875
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "VOO",
-      "category": "Market bull/bear indicator",
-      "price": {
-        "close": 680.6799926757812,
-        "open": 677.3599853515625,
-        "high": 680.8300170898438,
-        "low": 677.02001953125,
-        "volume": 4309500
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 665.6198715637901,
-        "ema_26": 667.7868917139423
-      },
-      "momentum": {
-        "rsi_14": 55.28167605982533,
-        "macd": -2.1670201501522115,
-        "macd_signal": -6.326735971723316,
-        "macd_histogram": 4.159715821571105,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7832478882734639,
-        "roc_5d": 2.985094198405114,
-        "roc_20d": 3.310212594324402,
-        "momentum_10": 33.95001220703125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "DGRO",
-      "category": "Dividend Growth",
-      "price": {
-        "close": 79.33499908447266,
-        "open": 78.98999786376953,
-        "high": 79.45500183105469,
-        "low": 78.95999908447266,
-        "volume": 792316
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 78.25289262816551,
-        "ema_26": 78.71201244952171
-      },
-      "momentum": {
-        "rsi_14": 47.86091991466327,
-        "macd": -0.45911982135619667,
-        "macd_signal": -0.5612000623626612,
-        "macd_histogram": 0.10208024100646451,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.6789289492329598,
-        "roc_5d": 3.0860187477304457,
-        "roc_20d": -0.3329138124727349,
-        "momentum_10": 1.214996337890625
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": true,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "SCHD",
-      "category": "Dividend Growth",
-      "price": {
-        "close": 34.5099983215332,
-        "open": 34.380001068115234,
-        "high": 34.54999923706055,
-        "low": 34.369998931884766,
-        "volume": 23663100
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 34.264063061046585,
-        "ema_26": 34.57217691193275
-      },
-      "momentum": {
-        "rsi_14": 43.96001372283826,
-        "macd": -0.3081138508861656,
-        "macd_signal": -0.2595491392822088,
-        "macd_histogram": -0.04856471160395681,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": NaN,
-        "roc_5d": 4.299521436329723,
-        "roc_20d": -1.0891403690536539,
-        "momentum_10": -0.6700019836425781
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "SCHG",
-      "category": "Dividend Growth",
-      "price": {
-        "close": 33.72999954223633,
-        "open": 33.630001068115234,
-        "high": 33.81999969482422,
-        "low": 33.619998931884766,
-        "volume": 4083650
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 32.7701606366063,
-        "ema_26": 32.815786211113455
-      },
-      "momentum": {
-        "rsi_14": 57.442859456837525,
-        "macd": -0.045625574507155875,
-        "macd_signal": -0.32655663127098156,
-        "macd_histogram": 0.2809310567638257,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.5664836658398009,
-        "roc_5d": 3.212971931625863,
-        "roc_20d": 5.935927702860955,
-        "momentum_10": 2.4099998474121094
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "FIX",
-      "category": "Defense/Industrial Tech",
-      "price": {
-        "close": 1191.3299560546875,
-        "open": 1207.1700439453125,
-        "high": 1209.050048828125,
-        "low": 1189.239990234375,
-        "volume": 105500
-      },
-      "moving_averages": {
-        "sma_20": 1166.6975036621093,
-        "sma_50": 1186.9762023925782,
-        "sma_200": NaN,
-        "ema_12": 1171.931156244931,
-        "ema_26": 1173.265831661538
-      },
-      "momentum": {
-        "rsi_14": 51.72136020622368,
-        "macd": -1.3346754166070696,
-        "macd_signal": -13.073756968044172,
-        "macd_histogram": 11.739081551437103,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 1266.2767347126753,
-        "bb_middle": 1166.6975036621093,
-        "bb_lower": 1067.1182726115433,
-        "volatility_20d": 3.8003308158553497
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.8533296130952328,
-        "roc_5d": -1.5372870191299293,
-        "roc_20d": 15.147177191470163,
-        "momentum_10": 112.739990234375
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
     {
       "symbol": "VUG",
       "category": "Market bull/bear indicator",
       "price": {
-        "close": 82.94999694824219,
-        "open": 82.05999755859375,
-        "high": 82.98999786376953,
-        "low": 81.7300033569336,
-        "volume": 7453200
+        "close": 83.58000183105469,
+        "open": 83.2699966430664,
+        "high": 83.69000244140625,
+        "low": 83.16999816894531,
+        "volume": 4118100
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 80.81328681143985,
-        "ema_26": 81.39490515217271
+        "ema_12": 81.23893527599598,
+        "ema_26": 81.55676416542323
       },
       "momentum": {
-        "rsi_14": 49.81096086104526,
-        "macd": -0.5816183407328595,
-        "macd_signal": -1.216468081626971,
-        "macd_histogram": 0.6348497408941116,
+        "rsi_14": 52.27417184770887,
+        "macd": -0.31782888942724696,
+        "macd_signal": -1.0367402431870263,
+        "macd_histogram": 0.7189113537597793,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -590,450 +40,10 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 1.0107089307114014,
-        "roc_5d": 7.1013559931777825,
-        "roc_20d": 3.9864616259228436,
-        "momentum_10": 2.8600006103515625
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "JEPI",
-      "category": "Market bull/bear indicator",
-      "price": {
-        "close": 57.03499984741211,
-        "open": 56.849998474121094,
-        "high": 57.06999969482422,
-        "low": 56.849998474121094,
-        "volume": 2092299
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 56.099226797982475,
-        "ema_26": 56.19372543294972
-      },
-      "momentum": {
-        "rsi_14": 54.836011019984234,
-        "macd": -0.09449863496724475,
-        "macd_signal": -0.2802762199893468,
-        "macd_histogram": 0.18577758502210207,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.46679476398030495,
-        "roc_5d": 2.4703557379976093,
-        "roc_20d": 1.721063238523568,
-        "momentum_10": 1.904998779296875
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "VWO",
-      "category": "International Equity",
-      "price": {
-        "close": 52.529998779296875,
-        "open": 52.439998626708984,
-        "high": 52.654998779296875,
-        "low": 52.375,
-        "volume": 8998661
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 52.963609630182034,
-        "ema_26": 53.67411272241765
-      },
-      "momentum": {
-        "rsi_14": 46.06718209096496,
-        "macd": -0.7105030922356121,
-        "macd_signal": -0.7271601037320268,
-        "macd_histogram": 0.01665701149641463,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.3246718238419932,
-        "roc_5d": -2.5417489940594007,
-        "roc_20d": -0.47366427772268516,
-        "momentum_10": -0.17000198364257812
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "FSTA",
-      "category": "Consumer Staples",
-      "price": {
-        "close": 56.72999954223633,
-        "open": 56.41999816894531,
-        "high": 56.7400016784668,
-        "low": 56.43000030517578,
-        "volume": 64068
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 56.67935897487993,
-        "ema_26": 56.9975250366858
-      },
-      "momentum": {
-        "rsi_14": 45.18837940184795,
-        "macd": -0.3181660618058686,
-        "macd_signal": -0.14410282614940662,
-        "macd_histogram": -0.17406323565646198,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7279826875598916,
-        "roc_5d": NaN,
-        "roc_20d": -3.438298651512628,
-        "momentum_10": -0.5600013732910156
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "AAPL",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 345.6700134277344,
-        "open": 343.5799865722656,
-        "high": 345.8299865722656,
-        "low": 342.6000061035156,
-        "volume": 12929900
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 341.37531992348954,
-        "ema_26": 343.4587906766249
-      },
-      "momentum": {
-        "rsi_14": 57.67719554231861,
-        "macd": -2.083470753135373,
-        "macd_signal": -2.2934198728930304,
-        "macd_histogram": 0.2099491197576575,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.946184861505639,
-        "roc_5d": 5.157236639815332,
-        "roc_20d": -2.786988446695726,
-        "momentum_10": 4.240020751953125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": true,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "VGK",
-      "category": "International Equity",
-      "price": {
-        "close": 85.61000061035156,
-        "open": 85.05999755859375,
-        "high": 85.73999786376953,
-        "low": 84.91000366210938,
-        "volume": 1456200
-      },
-      "moving_averages": {
-        "sma_20": 84.85574989318847,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 84.30744604115517,
-        "ema_26": 84.9733250917862
-      },
-      "momentum": {
-        "rsi_14": 54.81407520255597,
-        "macd": -0.6658790506310197,
-        "macd_signal": -0.8201320475759954,
-        "macd_histogram": 0.15425299694497574,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 87.91201383819673,
-        "bb_middle": 84.85574989318847,
-        "bb_lower": 81.79948594818022,
-        "volatility_20d": 1.169726358488742
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 1.4036097314290563,
-        "roc_5d": 2.699136256628809,
-        "roc_20d": 2.428809206537519,
-        "momentum_10": 1.1500015258789062
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "MSFT",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 466.6300048828125,
-        "open": 465.2799987792969,
-        "high": 466.8800048828125,
-        "low": 462.5799865722656,
-        "volume": 7264200
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 454.58027869904225,
-        "ema_26": 466.28440981551984
-      },
-      "momentum": {
-        "rsi_14": 50.148402012381716,
-        "macd": -11.704131116477583,
-        "macd_signal": -16.145969309789564,
-        "macd_histogram": 4.44183819331198,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 1.3950182627360475,
-        "roc_5d": 5.744653320712656,
-        "roc_20d": -4.755779017674444,
-        "momentum_10": 25.029998779296875
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "NFLX",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 64.75,
-        "open": 63.47999954223633,
-        "high": 64.91000366210938,
-        "low": 63.400001525878906,
-        "volume": 35078600
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 61.62012572327995,
-        "ema_26": 61.68337173437806
-      },
-      "momentum": {
-        "rsi_14": 60.2191836416845,
-        "macd": -0.06324601109811567,
-        "macd_signal": -0.8036219509104234,
-        "macd_histogram": 0.7403759398123078,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 2.452530408780418,
-        "roc_5d": 8.640942378740313,
-        "roc_20d": 9.98811138916218,
-        "momentum_10": 4.810001373291016
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "XLE",
-      "category": "Energy Sector",
-      "price": {
-        "close": 62.02000045776367,
-        "open": 61.5099983215332,
-        "high": 62.21500015258789,
-        "low": 61.470001220703125,
-        "volume": 9032107
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 60.52556179737617,
-        "ema_26": 61.299545991090696
-      },
-      "momentum": {
-        "rsi_14": 52.85002971417968,
-        "macd": -0.7739841937145258,
-        "macd_signal": -1.069137387164024,
-        "macd_histogram": 0.2951531934494982,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7799797450364077,
-        "roc_5d": 5.673882959573362,
-        "roc_20d": 1.8390786598073028,
-        "momentum_10": 0.22999954223632812
+        "roc_1d": 0.7594995852809872,
+        "roc_5d": 3.594449076486761,
+        "roc_20d": 5.663721167326319,
+        "momentum_10": 6.069999694824219
       },
       "signals": {
         "golden_cross": false,
@@ -1103,82 +113,27 @@
       }
     },
     {
-      "symbol": "XLP",
-      "category": "Consumer Staples",
+      "symbol": "SCHD",
+      "category": "Dividend Growth",
       "price": {
-        "close": 89.01000213623047,
-        "open": 88.4800033569336,
-        "high": 89.0199966430664,
-        "low": 88.45999908447266,
-        "volume": 4363800
-      },
-      "moving_averages": {
-        "sma_20": 89.98875007629394,
-        "sma_50": 89.89167556762695,
-        "sma_200": NaN,
-        "ema_12": 88.91906691083959,
-        "ema_26": 89.48806336865337
-      },
-      "momentum": {
-        "rsi_14": 47.55339431146698,
-        "macd": -0.5689964578137818,
-        "macd_signal": -0.31149907020974155,
-        "macd_histogram": -0.2574973876040403,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 93.58130818131666,
-        "bb_middle": 89.98875007629394,
-        "bb_lower": 86.39619197127122,
-        "volatility_20d": 0.9858710163823468
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7983713590603569,
-        "roc_5d": 1.1247506599877166,
-        "roc_20d": -3.5644645793591723,
-        "momentum_10": -0.9000015258789062
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "SOXX",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 141.75999450683594,
-        "open": 142.50999450683594,
-        "high": 143.8300018310547,
-        "low": 140.6699981689453,
-        "volume": 11293100
+        "close": 34.81999969482422,
+        "open": 34.599998474121094,
+        "high": 34.849998474121094,
+        "low": 34.599998474121094,
+        "volume": 15192300
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 141.319519073055,
-        "ema_26": 164.60654582579062
+        "ema_12": 34.34959177393545,
+        "ema_26": 34.5905341551099
       },
       "momentum": {
-        "rsi_14": 35.906499303328744,
-        "macd": -23.287026752735613,
-        "macd_signal": -33.84218174720937,
-        "macd_histogram": 10.555154994473753,
+        "rsi_14": 49.27034565132174,
+        "macd": -0.24094238117444888,
+        "macd_signal": -0.25582778766065684,
+        "macd_histogram": 0.014885406486207953,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -1195,15 +150,15 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": -0.9571790185420981,
-        "roc_5d": -4.718379036199982,
-        "roc_20d": 10.767300194132856,
-        "momentum_10": 13.019989013671875
+        "roc_1d": 0.8982943737136706,
+        "roc_5d": 3.492344244535195,
+        "roc_20d": -1.331825470416259,
+        "momentum_10": 0.470001220703125
       },
       "signals": {
         "golden_cross": false,
         "death_cross": false,
-        "macd_bullish_cross": false,
+        "macd_bullish_cross": true,
         "macd_bearish_cross": false,
         "rsi_overbought": false,
         "rsi_oversold": false,
@@ -1268,27 +223,27 @@
       }
     },
     {
-      "symbol": "MGK",
-      "category": "Market bull/bear indicator",
+      "symbol": "EME",
+      "category": "Defense/Industrial Tech",
       "price": {
-        "close": 84.7699966430664,
-        "open": 83.79000091552734,
-        "high": 84.81999969482422,
-        "low": 83.45999908447266,
-        "volume": 1218800
+        "close": 690.0900268554688,
+        "open": 693.1599731445312,
+        "high": 695.9998779296875,
+        "low": 686.67919921875,
+        "volume": 193748
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 82.41872221293377,
-        "ema_26": 82.95179221727692
+        "ema_12": 672.1772885469964,
+        "ema_26": 666.1158417028341
       },
       "momentum": {
-        "rsi_14": 49.92329984287571,
-        "macd": -0.5330700043431449,
-        "macd_signal": -1.2409361088100235,
-        "macd_histogram": 0.7078661044668786,
+        "rsi_14": 57.526412250791154,
+        "macd": 6.061446844162219,
+        "macd_signal": 0.42529574338235976,
+        "macd_histogram": 5.63615110077986,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -1305,10 +260,10 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 1.0851371644308383,
-        "roc_5d": 7.195238594161557,
-        "roc_20d": 4.525275262633199,
-        "momentum_10": 3.3699951171875
+        "roc_1d": -0.267360693038432,
+        "roc_5d": 1.2827550572692248,
+        "roc_20d": 9.761111307425296,
+        "momentum_10": 58.86004638671875
       },
       "signals": {
         "golden_cross": false,
@@ -1323,27 +278,27 @@
       }
     },
     {
-      "symbol": "VTIP",
-      "category": "Fixed Income",
+      "symbol": "DGRO",
+      "category": "Dividend Growth",
       "price": {
-        "close": 48.0,
-        "open": 48.02000045776367,
-        "high": 48.029998779296875,
-        "low": 47.9900016784668,
-        "volume": 1785730
+        "close": 79.33499908447266,
+        "open": 78.98999786376953,
+        "high": 79.45500183105469,
+        "low": 78.95999908447266,
+        "volume": 792316
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 48.327397653162166,
-        "ema_26": 48.49497645015546
+        "ema_12": 78.25289262816551,
+        "ema_26": 78.71201244952171
       },
       "momentum": {
-        "rsi_14": 49.05395350776578,
-        "macd": -0.16757879699329692,
-        "macd_signal": -0.09390610476849112,
-        "macd_histogram": -0.0736726922248058,
+        "rsi_14": 47.86091991466327,
+        "macd": -0.45911982135619667,
+        "macd_signal": -0.5612000623626612,
+        "macd_histogram": 0.10208024100646451,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -1360,10 +315,560 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": -0.020825498610188564,
+        "roc_1d": 0.6789289492329598,
+        "roc_5d": 3.0860187477304457,
+        "roc_20d": -0.3329138124727349,
+        "momentum_10": 1.214996337890625
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": true,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "VDE",
+      "category": "Energy Sector",
+      "price": {
+        "close": 171.74000549316406,
+        "open": 170.25,
+        "high": 172.10000610351562,
+        "low": 170.5,
+        "volume": 127417
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 167.47005446338673,
+        "ema_26": 169.75912862647354
+      },
+      "momentum": {
+        "rsi_14": 49.18863026906303,
+        "macd": -2.289074163086809,
+        "macd_signal": -3.1452047212453147,
+        "macd_histogram": 0.8561305581585055,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.857415271513795,
+        "roc_5d": 6.327390385319376,
+        "roc_20d": 1.850320523261928,
+        "momentum_10": 0.660003662109375
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "VGT",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 108.91000366210938,
+        "open": 108.5,
+        "high": 109.3499984741211,
+        "low": 108.41000366210938,
+        "volume": 2131900
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 105.72100602969773,
+        "ema_26": 106.88575622775718
+      },
+      "momentum": {
+        "rsi_14": 56.290290299497656,
+        "macd": -1.1647501980594512,
+        "macd_signal": -2.327274510551872,
+        "macd_histogram": 1.1625243124924207,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.49829371767213804,
+        "roc_5d": 1.9565661610710716,
+        "roc_20d": 6.1915037584588495,
+        "momentum_10": 8.080001831054688
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 274.2099914550781,
+        "open": 274.6600036621094,
+        "high": 275.6000061035156,
+        "low": 273.1499938964844,
+        "volume": 13949800
+      },
+      "moving_averages": {
+        "sma_20": 259.7557456970215,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 264.3471429241815,
+        "ema_26": 260.6571004929558
+      },
+      "momentum": {
+        "rsi_14": 65.95280842359453,
+        "macd": 3.69004243122572,
+        "macd_signal": 1.3845303798030513,
+        "macd_histogram": 2.305512051422669,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 274.77820314271196,
+        "bb_middle": 259.7557456970215,
+        "bb_lower": 244.73328825133106,
+        "volatility_20d": 2.0804631646879415
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.3549997274817196,
+        "roc_5d": 5.697104882459736,
+        "roc_20d": 15.059576631362482,
+        "momentum_10": 24.339996337890625
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 292.9100036621094,
+        "open": 291.5,
+        "high": 293.5199890136719,
+        "low": 290.8999938964844,
+        "volume": 13247100
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 283.4007007960429,
+        "ema_26": 285.15390378523307
+      },
+      "momentum": {
+        "rsi_14": 52.467844532436615,
+        "macd": -1.7532029891901857,
+        "macd_signal": -4.8277746455420685,
+        "macd_histogram": 3.074571656351883,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 1.2058565657023568,
+        "roc_5d": 5.085482288012111,
+        "roc_20d": 7.253752147879844,
+        "momentum_10": 20.92999267578125
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "NFLX",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 65.58999633789062,
+        "open": 65.27999877929688,
+        "high": 65.75,
+        "low": 64.81999969482422,
+        "volume": 18554100
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 62.230875048604666,
+        "ema_26": 61.972751334638254
+      },
+      "momentum": {
+        "rsi_14": 63.7931068559274,
+        "macd": 0.25812371396641254,
+        "macd_signal": -0.5912728179350563,
+        "macd_histogram": 0.8493965319014688,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 1.2972916415299185,
+        "roc_5d": 8.449068839833117,
+        "roc_20d": 10.402283296332504,
+        "momentum_10": 5.599994659423828
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "FSTA",
+      "category": "Consumer Staples",
+      "price": {
+        "close": 56.72999954223633,
+        "open": 56.41999816894531,
+        "high": 56.7400016784668,
+        "low": 56.43000030517578,
+        "volume": 64068
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 56.67935897487993,
+        "ema_26": 56.9975250366858
+      },
+      "momentum": {
+        "rsi_14": 45.18837940184795,
+        "macd": -0.3181660618058686,
+        "macd_signal": -0.14410282614940662,
+        "macd_histogram": -0.17406323565646198,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.7279826875598916,
         "roc_5d": NaN,
-        "roc_20d": -1.4778349808356905,
-        "momentum_10": -0.7400016784667969
+        "roc_20d": -3.438298651512628,
+        "momentum_10": -0.5600013732910156
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "TSM",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 348.1099853515625,
+        "open": 349.8500061035156,
+        "high": 352.80999755859375,
+        "low": 346.8800048828125,
+        "volume": 4008900
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 347.55456507281514,
+        "ema_26": 357.3942673977271
+      },
+      "momentum": {
+        "rsi_14": 46.149116288488074,
+        "macd": -9.839702324911968,
+        "macd_signal": -13.218009904556684,
+        "macd_histogram": 3.3783075796447157,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -0.4973619327130363,
+        "roc_5d": -2.473809892264245,
+        "roc_20d": 1.6854557093518352,
+        "momentum_10": 23.8499755859375
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 398.3800048828125,
+        "open": 400.010009765625,
+        "high": 401.17999267578125,
+        "low": 396.32000732421875,
+        "volume": 9754900
+      },
+      "moving_averages": {
+        "sma_20": 351.8388702392578,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 374.6024509447871,
+        "ema_26": 356.68793862770275
+      },
+      "momentum": {
+        "rsi_14": 66.85699699039637,
+        "macd": 17.91451231708436,
+        "macd_signal": 10.976900964845536,
+        "macd_histogram": 6.937611352238823,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 415.7647446685261,
+        "bb_middle": 351.8388702392578,
+        "bb_lower": 287.9129958099895,
+        "volatility_20d": 4.356039471831796
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -0.31777531166453654,
+        "roc_5d": 2.3981538060884544,
+        "roc_20d": 41.355215656829756,
+        "momentum_10": 73.72500610351562
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "SPLV",
+      "category": "Low Volatility/Defensive",
+      "price": {
+        "close": 76.31999969482422,
+        "open": 75.75,
+        "high": 76.31999969482422,
+        "low": 75.62000274658203,
+        "volume": 985100
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 75.55788972716908,
+        "ema_26": 75.9936379294532
+      },
+      "momentum": {
+        "rsi_14": 58.6712193990306,
+        "macd": -0.4357482022841168,
+        "macd_signal": -0.3778334322331907,
+        "macd_histogram": -0.0579147700509261,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 1.0325638997133568,
+        "roc_5d": 3.016805882393525,
+        "roc_20d": -2.2415780797242935,
+        "momentum_10": 0.839996337890625
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 141.8300018310547,
+        "open": 140.02000427246094,
+        "high": 143.57000732421875,
+        "low": 139.8800048828125,
+        "volume": 116821500
+      },
+      "moving_averages": {
+        "sma_20": 137.77132415771484,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 137.33855665586069,
+        "ema_26": 145.85689712928286
+      },
+      "momentum": {
+        "rsi_14": 50.99777202366118,
+        "macd": -8.518340473422171,
+        "macd_signal": -12.143780355674965,
+        "macd_histogram": 3.6254398822527936,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 158.40781443911047,
+        "bb_middle": 137.77132415771484,
+        "bb_lower": 117.13483387631922,
+        "volatility_20d": 4.576596003483757
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.7243834174746722,
+        "roc_5d": 2.9469386896181726,
+        "roc_20d": -5.003349677168789,
+        "momentum_10": 15.530105590820312
       },
       "signals": {
         "golden_cross": false,
@@ -1433,36 +938,36 @@
       }
     },
     {
-      "symbol": "AMZN",
-      "category": "AI bubble indicator",
+      "symbol": "VEA",
+      "category": "International Equity",
       "price": {
-        "close": 274.2099914550781,
-        "open": 274.6600036621094,
-        "high": 275.6000061035156,
-        "low": 273.1499938964844,
-        "volume": 13949800
+        "close": 66.48999786376953,
+        "open": 66.0999984741211,
+        "high": 66.58000183105469,
+        "low": 66.08000183105469,
+        "volume": 9193942
       },
       "moving_averages": {
-        "sma_20": 259.7557456970215,
+        "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 264.3471429241815,
-        "ema_26": 260.6571004929558
+        "ema_12": 65.93496650046072,
+        "ema_26": 66.5966890542723
       },
       "momentum": {
-        "rsi_14": 65.95280842359453,
-        "macd": 3.69004243122572,
-        "macd_signal": 1.3845303798030513,
-        "macd_histogram": 2.305512051422669,
+        "rsi_14": 46.14294890918274,
+        "macd": -0.6617225538115861,
+        "macd_signal": -0.7478710325998877,
+        "macd_histogram": 0.08614847878830167,
         "stochastic_k": null,
         "stochastic_d": null
       },
       "volatility": {
         "atr_14": NaN,
-        "bb_upper": 274.77820314271196,
-        "bb_middle": 259.7557456970215,
-        "bb_lower": 244.73328825133106,
-        "volatility_20d": 2.0804631646879415
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
       },
       "trend": {
         "adx": NaN,
@@ -1470,10 +975,560 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 0.3549997274817196,
-        "roc_5d": 5.697104882459736,
-        "roc_20d": 15.059576631362482,
-        "momentum_10": 24.339996337890625
+        "roc_1d": 0.7882319742980703,
+        "roc_5d": 1.002576354788287,
+        "roc_20d": 1.2486671504309488,
+        "momentum_10": 0.6299972534179688
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": true,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "SPY",
+      "category": "Market bull/bear indicator",
+      "price": {
+        "close": 740.22998046875,
+        "open": 736.6199951171875,
+        "high": 740.469970703125,
+        "low": 736.27001953125,
+        "volume": 27997500
+      },
+      "moving_averages": {
+        "sma_20": 723.1662506103515,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 724.6934599430679,
+        "ema_26": 727.1586617126396
+      },
+      "momentum": {
+        "rsi_14": 60.231580766227665,
+        "macd": -2.465201769571763,
+        "macd_signal": -6.836790378127233,
+        "macd_histogram": 4.37158860855547,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 751.9775255004159,
+        "bb_middle": 723.1662506103515,
+        "bb_lower": 694.3549757202871,
+        "volatility_20d": 1.7053259450023155
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.7883527596667994,
+        "roc_5d": 2.932664764958548,
+        "roc_20d": 6.2068685286373215,
+        "momentum_10": 34.54998779296875
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "HWM",
+      "category": "Defense/Industrial Tech",
+      "price": {
+        "close": 249.83999633789062,
+        "open": 247.9600067138672,
+        "high": 250.3699951171875,
+        "low": 246.98500061035156,
+        "volume": 609162
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 239.21046809151986,
+        "ema_26": 231.6395332980537
+      },
+      "momentum": {
+        "rsi_14": 66.83559647837461,
+        "macd": 7.570934793466165,
+        "macd_signal": 5.932497297196051,
+        "macd_histogram": 1.6384374962701145,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.9006081022746137,
+        "roc_5d": 3.702473118354477,
+        "roc_20d": 18.368307987083355,
+        "momentum_10": 27.830001831054688
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "INTC",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 57.06999969482422,
+        "open": 57.61000061035156,
+        "high": 58.18000030517578,
+        "low": 56.529998779296875,
+        "volume": 39582200
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 57.01415292681609,
+        "ema_26": 59.5505303007607
+      },
+      "momentum": {
+        "rsi_14": 44.96444678141562,
+        "macd": -2.5363773739446103,
+        "macd_signal": -3.77954528286865,
+        "macd_histogram": 1.2431679089240397,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -1.6034488020272075,
+        "roc_5d": -2.5943001430364987,
+        "roc_20d": 4.773266781446073,
+        "momentum_10": 3.7900009155273438
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "VYM",
+      "category": "Dividend Growth",
+      "price": {
+        "close": 161.08999633789062,
+        "open": 160.44000244140625,
+        "high": 161.3699951171875,
+        "low": 160.25010681152344,
+        "volume": 675342
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 158.26943135092782,
+        "ema_26": 158.76647474443894
+      },
+      "momentum": {
+        "rsi_14": 57.23583828383503,
+        "macd": -0.49704339351112026,
+        "macd_signal": -0.9480350775998785,
+        "macd_histogram": 0.4509916840887582,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.693837129638375,
+        "roc_5d": 2.66394275586308,
+        "roc_20d": 1.723917477277781,
+        "momentum_10": 4.4499969482421875
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "ETH-USD",
+      "category": "Crypto indicator",
+      "price": {
+        "close": 1563.0799560546875,
+        "open": 1560.1011962890625,
+        "high": 1570.90673828125,
+        "low": 1555.71484375,
+        "volume": 11469192192
+      },
+      "moving_averages": {
+        "sma_20": 1457.9045349121093,
+        "sma_50": 1684.8167822265625,
+        "sma_200": 2034.7779797363282,
+        "ema_12": 1493.040928617793,
+        "ema_26": 1537.9725756985317
+      },
+      "momentum": {
+        "rsi_14": 51.777849663534745,
+        "macd": -44.931647080738685,
+        "macd_signal": -75.99964080211407,
+        "macd_histogram": 31.067993721375387,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": 81.29020251025968,
+        "bb_upper": 1575.8750409577117,
+        "bb_middle": 1457.9045349121093,
+        "bb_lower": 1339.9340288665069,
+        "volatility_20d": 3.639159277945304
+      },
+      "trend": {
+        "adx": 38.88967276198303,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 3.3687317915525927,
+        "roc_5d": 1.709378287449237,
+        "roc_20d": 10.672253887519535,
+        "momentum_10": 107.3800048828125
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "TEM",
+      "category": "Defense/Industrial Tech",
+      "price": {
+        "close": 66.56999969482422,
+        "open": 67.3499984741211,
+        "high": 67.87999725341797,
+        "low": 66.33000183105469,
+        "volume": 1575100
+      },
+      "moving_averages": {
+        "sma_20": 61.860999488830565,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 64.20681321219696,
+        "ema_26": 63.746241060044
+      },
+      "momentum": {
+        "rsi_14": 54.37738298488317,
+        "macd": 0.4605721521529631,
+        "macd_signal": -0.9508664102618841,
+        "macd_histogram": 1.411438562414847,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 71.62829984331293,
+        "bb_middle": 61.860999488830565,
+        "bb_lower": 52.0936991343482,
+        "volatility_20d": 5.343939359979545
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.6045058741842801,
+        "roc_5d": 1.185588643323432,
+        "roc_20d": 30.31222646152154,
+        "momentum_10": 12.020000457763672
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "QUBT",
+      "category": "Quantum/Emerging Tech",
+      "price": {
+        "close": 5.539999961853027,
+        "open": 5.449999809265137,
+        "high": 5.599999904632568,
+        "low": 5.394999980926514,
+        "volume": 4669200
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 5.59932086767567,
+        "ema_26": 5.632032355537041
+      },
+      "momentum": {
+        "rsi_14": 53.5324420022908,
+        "macd": -0.03271148786137168,
+        "macd_signal": -0.09724021257671095,
+        "macd_histogram": 0.06452872471533927,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": NaN,
+        "roc_5d": 2.1951661677659384,
+        "roc_20d": 20.697162912500477,
+        "momentum_10": 0.019999980926513672
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "QQQM",
+      "category": "Market bull/bear indicator",
+      "price": {
+        "close": 280.3800048828125,
+        "open": 279.6099853515625,
+        "high": 281.43499755859375,
+        "low": 279.40399169921875,
+        "volume": 2061300
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 273.8111088216567,
+        "ema_26": 273.67039624245365
+      },
+      "momentum": {
+        "rsi_14": 56.901600921206,
+        "macd": 0.14071257920306834,
+        "macd_signal": -2.195123653197939,
+        "macd_histogram": 2.3358362324010074,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.5342572900120635,
+        "roc_5d": 1.986029095154751,
+        "roc_20d": 7.404718633878593,
+        "momentum_10": 19.8699951171875
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "ASML",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 1344.5400390625,
+        "open": 1358.4599609375,
+        "high": 1363.4599609375,
+        "low": 1334.280029296875,
+        "volume": 676200
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 1351.898498766645,
+        "ema_26": 1372.4100214829225
+      },
+      "momentum": {
+        "rsi_14": 46.99534899157131,
+        "macd": -20.511522716277568,
+        "macd_signal": -35.54109049741476,
+        "macd_histogram": 15.029567781137189,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -1.4996205563825638,
+        "roc_5d": -3.757255687681471,
+        "roc_20d": 3.1816990826365243,
+        "momentum_10": 97.530029296875
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "VTIP",
+      "category": "Fixed Income",
+      "price": {
+        "close": 48.0,
+        "open": 48.02000045776367,
+        "high": 48.029998779296875,
+        "low": 47.9900016784668,
+        "volume": 1785730
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 48.327397653162166,
+        "ema_26": 48.49497645015546
+      },
+      "momentum": {
+        "rsi_14": 49.05395350776578,
+        "macd": -0.16757879699329692,
+        "macd_signal": -0.09390610476849112,
+        "macd_histogram": -0.0736726922248058,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -0.020825498610188564,
+        "roc_5d": NaN,
+        "roc_20d": -1.4778349808356905,
+        "momentum_10": -0.7400016784667969
       },
       "signals": {
         "golden_cross": false,
@@ -1598,6 +1653,116 @@
       }
     },
     {
+      "symbol": "XLP",
+      "category": "Consumer Staples",
+      "price": {
+        "close": 89.01000213623047,
+        "open": 88.4800033569336,
+        "high": 89.0199966430664,
+        "low": 88.45999908447266,
+        "volume": 4363800
+      },
+      "moving_averages": {
+        "sma_20": 89.98875007629394,
+        "sma_50": 89.89167556762695,
+        "sma_200": NaN,
+        "ema_12": 88.91906691083959,
+        "ema_26": 89.48806336865337
+      },
+      "momentum": {
+        "rsi_14": 47.55339431146698,
+        "macd": -0.5689964578137818,
+        "macd_signal": -0.31149907020974155,
+        "macd_histogram": -0.2574973876040403,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 93.58130818131666,
+        "bb_middle": 89.98875007629394,
+        "bb_lower": 86.39619197127122,
+        "volatility_20d": 0.9858710163823468
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.7983713590603569,
+        "roc_5d": 1.1247506599877166,
+        "roc_20d": -3.5644645793591723,
+        "momentum_10": -0.9000015258789062
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "VWO",
+      "category": "International Equity",
+      "price": {
+        "close": 52.529998779296875,
+        "open": 52.439998626708984,
+        "high": 52.654998779296875,
+        "low": 52.375,
+        "volume": 8998661
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 52.963609630182034,
+        "ema_26": 53.67411272241765
+      },
+      "momentum": {
+        "rsi_14": 46.06718209096496,
+        "macd": -0.7105030922356121,
+        "macd_signal": -0.7271601037320268,
+        "macd_histogram": 0.01665701149641463,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.3246718238419932,
+        "roc_5d": -2.5417489940594007,
+        "roc_20d": -0.47366427772268516,
+        "momentum_10": -0.17000198364257812
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
       "symbol": "AXON",
       "category": "Defense/Industrial Tech",
       "price": {
@@ -1653,137 +1818,27 @@
       }
     },
     {
-      "symbol": "AMD",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 481.1000061035156,
-        "open": 484.70001220703125,
-        "high": 492.1700134277344,
-        "low": 478.0299987792969,
-        "volume": 9152000
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 472.08105014623703,
-        "ema_26": 472.10764800707324
-      },
-      "momentum": {
-        "rsi_14": 54.237839483615886,
-        "macd": -0.026597860836204745,
-        "macd_signal": -8.822217803180772,
-        "macd_histogram": 8.795619942344567,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": -1.337104523801358,
-        "roc_5d": -5.142156029198386,
-        "roc_20d": 18.488783476568706,
-        "momentum_10": 73.64999389648438
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "SPY",
+      "symbol": "JEPI",
       "category": "Market bull/bear indicator",
       "price": {
-        "close": 740.22998046875,
-        "open": 736.6199951171875,
-        "high": 740.469970703125,
-        "low": 736.27001953125,
-        "volume": 27997500
-      },
-      "moving_averages": {
-        "sma_20": 723.1662506103515,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 724.6934599430679,
-        "ema_26": 727.1586617126396
-      },
-      "momentum": {
-        "rsi_14": 60.231580766227665,
-        "macd": -2.465201769571763,
-        "macd_signal": -6.836790378127233,
-        "macd_histogram": 4.37158860855547,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 751.9775255004159,
-        "bb_middle": 723.1662506103515,
-        "bb_lower": 694.3549757202871,
-        "volatility_20d": 1.7053259450023155
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7883527596667994,
-        "roc_5d": 2.932664764958548,
-        "roc_20d": 6.2068685286373215,
-        "momentum_10": 34.54998779296875
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "VGT",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 108.37000274658203,
-        "open": 106.62999725341797,
-        "high": 108.47000122070312,
-        "low": 106.25,
-        "volume": 3133500
+        "close": 57.03499984741211,
+        "open": 56.849998474121094,
+        "high": 57.06999969482422,
+        "low": 56.849998474121094,
+        "volume": 2092299
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 105.14118827835017,
-        "ema_26": 106.723816433009
+        "ema_12": 56.099226797982475,
+        "ema_26": 56.19372543294972
       },
       "momentum": {
-        "rsi_14": 55.157612053000925,
-        "macd": -1.5826281546588348,
-        "macd_signal": -2.6179055886749767,
-        "macd_histogram": 1.035277434016142,
+        "rsi_14": 54.836011019984234,
+        "macd": -0.09449863496724475,
+        "macd_signal": -0.2802762199893468,
+        "macd_histogram": 0.18577758502210207,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -1800,10 +1855,10 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": NaN,
-        "roc_5d": 7.9705088981602445,
-        "roc_20d": 4.887730416835057,
-        "momentum_10": 3.3000030517578125
+        "roc_1d": 0.46679476398030495,
+        "roc_5d": 2.4703557379976093,
+        "roc_20d": 1.721063238523568,
+        "momentum_10": 1.904998779296875
       },
       "signals": {
         "golden_cross": false,
@@ -1818,742 +1873,27 @@
       }
     },
     {
-      "symbol": "CRWD",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 257.07000732421875,
-        "open": 253.19500732421875,
-        "high": 258.20001220703125,
-        "low": 250.7220001220703,
-        "volume": 5526700
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 244.72244358092658,
-        "ema_26": 241.14266098175688
-      },
-      "momentum": {
-        "rsi_14": 50.146296188581374,
-        "macd": 3.579782599169704,
-        "macd_signal": 1.3278886514876527,
-        "macd_histogram": 2.251893947682051,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 1.4242880591520457,
-        "roc_5d": 9.331009222893961,
-        "roc_20d": 21.915017822303206,
-        "momentum_10": 10.70001220703125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "QQQM",
-      "category": "Market bull/bear indicator",
-      "price": {
-        "close": 280.3800048828125,
-        "open": 279.6099853515625,
-        "high": 281.43499755859375,
-        "low": 279.40399169921875,
-        "volume": 2061300
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 273.8111088216567,
-        "ema_26": 273.67039624245365
-      },
-      "momentum": {
-        "rsi_14": 56.901600921206,
-        "macd": 0.14071257920306834,
-        "macd_signal": -2.195123653197939,
-        "macd_histogram": 2.3358362324010074,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.5342572900120635,
-        "roc_5d": 1.986029095154751,
-        "roc_20d": 7.404718633878593,
-        "momentum_10": 19.8699951171875
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "GOOGL",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 292.9100036621094,
-        "open": 291.5,
-        "high": 293.5199890136719,
-        "low": 290.8999938964844,
-        "volume": 13247100
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 283.4007007960429,
-        "ema_26": 285.15390378523307
-      },
-      "momentum": {
-        "rsi_14": 52.467844532436615,
-        "macd": -1.7532029891901857,
-        "macd_signal": -4.8277746455420685,
-        "macd_histogram": 3.074571656351883,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 1.2058565657023568,
-        "roc_5d": 5.085482288012111,
-        "roc_20d": 7.253752147879844,
-        "momentum_10": 20.92999267578125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "NQ=F",
-      "category": "Market bull/bear indicator",
-      "price": {
-        "close": 28272.5,
-        "open": 28215.25,
-        "high": 28389.5,
-        "low": 28057.75,
-        "volume": 427268
-      },
-      "moving_averages": {
-        "sma_20": 27188.4,
-        "sma_50": 27721.7,
-        "sma_200": NaN,
-        "ema_12": 27580.904372202538,
-        "ema_26": 27441.925097220035
-      },
-      "momentum": {
-        "rsi_14": 58.541328669014206,
-        "macd": 138.97927498250283,
-        "macd_signal": -105.35682330915841,
-        "macd_histogram": 244.33609829166124,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 28734.153419857175,
-        "bb_middle": 27188.4,
-        "bb_lower": 25642.646580142828,
-        "volatility_20d": 1.7743098733118534
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.4485499844561813,
-        "roc_5d": 0.5208703690535499,
-        "roc_20d": 4.843046001520412,
-        "momentum_10": 2223.25
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "ITA",
-      "category": "Defense/Industrial Tech",
-      "price": {
-        "close": 75.8499984741211,
-        "open": 75.4000015258789,
-        "high": 76.0,
-        "low": 75.12999725341797,
-        "volume": 705566
-      },
-      "moving_averages": {
-        "sma_20": 72.80122985839844,
-        "sma_50": 112.66409591674805,
-        "sma_200": NaN,
-        "ema_12": 73.8805261996348,
-        "ema_26": 81.93521514629636
-      },
-      "momentum": {
-        "rsi_14": 36.5438968121807,
-        "macd": -8.054688946661557,
-        "macd_signal": -11.886008856791124,
-        "macd_histogram": 3.831319910129567,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 75.77102575584715,
-        "bb_middle": 72.80122985839844,
-        "bb_lower": 69.83143396094974,
-        "volatility_20d": 1.516577155279899
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 1.2067366569380678,
-        "roc_5d": 6.083913949819708,
-        "roc_20d": 10.2951900198595,
-        "momentum_10": 3.4300003051757812
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "GLD",
-      "category": "Precious Metals",
-      "price": {
-        "close": 332.44000244140625,
-        "open": 333.0,
-        "high": 334.1099853515625,
-        "low": 332.04998779296875,
-        "volume": 2932900
-      },
-      "moving_averages": {
-        "sma_20": 337.5749984741211,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 334.97590854014624,
-        "ema_26": 340.3170032269015
-      },
-      "momentum": {
-        "rsi_14": 44.486689972278434,
-        "macd": -5.341094686755241,
-        "macd_signal": -5.546185309012973,
-        "macd_histogram": 0.20509062225773178,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 350.15554950307916,
-        "bb_middle": 337.5749984741211,
-        "bb_lower": 324.9944474451631,
-        "volatility_20d": 1.92766392714077
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7790970267864905,
-        "roc_5d": -1.9900350692576896,
-        "roc_20d": 4.87727645884426,
-        "momentum_10": -6.220001220703125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "INTC",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 57.06999969482422,
-        "open": 57.61000061035156,
-        "high": 58.18000030517578,
-        "low": 56.529998779296875,
-        "volume": 39582200
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 57.01415292681609,
-        "ema_26": 59.5505303007607
-      },
-      "momentum": {
-        "rsi_14": 44.96444678141562,
-        "macd": -2.5363773739446103,
-        "macd_signal": -3.77954528286865,
-        "macd_histogram": 1.2431679089240397,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": -1.6034488020272075,
-        "roc_5d": -2.5943001430364987,
-        "roc_20d": 4.773266781446073,
-        "momentum_10": 3.7900009155273438
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "ETH-USD",
-      "category": "Crypto indicator",
-      "price": {
-        "close": 1563.0799560546875,
-        "open": 1560.1011962890625,
-        "high": 1570.90673828125,
-        "low": 1555.71484375,
-        "volume": 11469192192
-      },
-      "moving_averages": {
-        "sma_20": 1457.9045349121093,
-        "sma_50": 1684.8167822265625,
-        "sma_200": 2034.7779797363282,
-        "ema_12": 1493.040928617793,
-        "ema_26": 1537.9725756985317
-      },
-      "momentum": {
-        "rsi_14": 51.777849663534745,
-        "macd": -44.931647080738685,
-        "macd_signal": -75.99964080211407,
-        "macd_histogram": 31.067993721375387,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": 81.29020251025968,
-        "bb_upper": 1575.8750409577117,
-        "bb_middle": 1457.9045349121093,
-        "bb_lower": 1339.9340288665069,
-        "volatility_20d": 3.639159277945304
-      },
-      "trend": {
-        "adx": 38.88967276198303,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 3.3687317915525927,
-        "roc_5d": 1.709378287449237,
-        "roc_20d": 10.672253887519535,
-        "momentum_10": 107.3800048828125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "LRCX",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 179.0500030517578,
-        "open": 180.64999389648438,
-        "high": 181.6999969482422,
-        "low": 177.36000061035156,
-        "volume": 3762400
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 185.88378148982454,
-        "ema_26": 195.9999570347923
-      },
-      "momentum": {
-        "rsi_14": 40.324090046741205,
-        "macd": -10.116175544967746,
-        "macd_signal": -11.74479039067701,
-        "macd_histogram": 1.628614845709265,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": -1.2301388694590742,
-        "roc_5d": -9.476981364906202,
-        "roc_20d": -3.2214429663462885,
-        "momentum_10": 1.1800079345703125
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "VEA",
-      "category": "International Equity",
-      "price": {
-        "close": 66.48999786376953,
-        "open": 66.0999984741211,
-        "high": 66.58000183105469,
-        "low": 66.08000183105469,
-        "volume": 9193942
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 65.93496650046072,
-        "ema_26": 66.5966890542723
-      },
-      "momentum": {
-        "rsi_14": 46.14294890918274,
-        "macd": -0.6617225538115861,
-        "macd_signal": -0.7478710325998877,
-        "macd_histogram": 0.08614847878830167,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7882319742980703,
-        "roc_5d": 1.002576354788287,
-        "roc_20d": 1.2486671504309488,
-        "momentum_10": 0.6299972534179688
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": true,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "EME",
-      "category": "Defense/Industrial Tech",
-      "price": {
-        "close": 690.0900268554688,
-        "open": 693.1599731445312,
-        "high": 695.9998779296875,
-        "low": 686.67919921875,
-        "volume": 193748
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 672.1772885469964,
-        "ema_26": 666.1158417028341
-      },
-      "momentum": {
-        "rsi_14": 57.526412250791154,
-        "macd": 6.061446844162219,
-        "macd_signal": 0.42529574338235976,
-        "macd_histogram": 5.63615110077986,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": -0.267360693038432,
-        "roc_5d": 1.2827550572692248,
-        "roc_20d": 9.761111307425296,
-        "momentum_10": 58.86004638671875
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "^VIX",
-      "category": "Market volatility indicator",
-      "price": {
-        "close": 14.819999694824219,
-        "open": 15.680000305175781,
-        "high": 15.6899995803833,
-        "low": 14.6899995803833,
-        "volume": 0
-      },
-      "moving_averages": {
-        "sma_20": 20.918499851226805,
-        "sma_50": 21.383599967956542,
-        "sma_200": 18.720500059127808,
-        "ema_12": 19.332485603103216,
-        "ema_26": 20.787857293192125
-      },
-      "momentum": {
-        "rsi_14": 36.644737930500895,
-        "macd": -1.45537169008891,
-        "macd_signal": -0.42250408597520434,
-        "macd_histogram": -1.0328676041137057,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": 2.7655567861192485,
-        "bb_upper": 27.503195054181802,
-        "bb_middle": 20.918499851226805,
-        "bb_lower": 14.333804648271808,
-        "volatility_20d": 10.081126298290629
-      },
-      "trend": {
-        "adx": 19.5828051035028,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": -5.484697663352001,
-        "roc_5d": -29.12482160224219,
-        "roc_20d": -44.70149210179719,
-        "momentum_10": -11.40999984741211
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "AVGO",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 398.3800048828125,
-        "open": 400.010009765625,
-        "high": 401.17999267578125,
-        "low": 396.32000732421875,
-        "volume": 9754900
-      },
-      "moving_averages": {
-        "sma_20": 351.8388702392578,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 374.6024509447871,
-        "ema_26": 356.68793862770275
-      },
-      "momentum": {
-        "rsi_14": 66.85699699039637,
-        "macd": 17.91451231708436,
-        "macd_signal": 10.976900964845536,
-        "macd_histogram": 6.937611352238823,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 415.7647446685261,
-        "bb_middle": 351.8388702392578,
-        "bb_lower": 287.9129958099895,
-        "volatility_20d": 4.356039471831796
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": -0.31777531166453654,
-        "roc_5d": 2.3981538060884544,
-        "roc_20d": 41.355215656829756,
-        "momentum_10": 73.72500610351562
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "FENY",
+      "symbol": "XLE",
       "category": "Energy Sector",
       "price": {
-        "close": 33.81999969482422,
-        "open": 33.540000915527344,
-        "high": 33.918399810791016,
-        "low": 33.59000015258789,
-        "volume": 575299
+        "close": 62.02000045776367,
+        "open": 61.5099983215332,
+        "high": 62.21500015258789,
+        "low": 61.470001220703125,
+        "volume": 9032107
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 32.99492700573992,
-        "ema_26": 33.44790725330484
+        "ema_12": 60.52556179737617,
+        "ema_26": 61.299545991090696
       },
       "momentum": {
-        "rsi_14": 51.5496556851474,
-        "macd": -0.4529802475649234,
-        "macd_signal": -0.6216725021808683,
-        "macd_histogram": 0.16869225461594495,
+        "rsi_14": 52.85002971417968,
+        "macd": -0.7739841937145258,
+        "macd_signal": -1.069137387164024,
+        "macd_histogram": 0.2951531934494982,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -2570,10 +1910,10 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 0.7747267905064081,
-        "roc_5d": 5.621484107830832,
-        "roc_20d": 1.959606758397281,
-        "momentum_10": 0.13000106811523438
+        "roc_1d": 0.7799797450364077,
+        "roc_5d": 5.673882959573362,
+        "roc_20d": 1.8390786598073028,
+        "momentum_10": 0.22999954223632812
       },
       "signals": {
         "golden_cross": false,
@@ -2588,27 +1928,27 @@
       }
     },
     {
-      "symbol": "ASML",
+      "symbol": "MSFT",
       "category": "AI bubble indicator",
       "price": {
-        "close": 1344.5400390625,
-        "open": 1358.4599609375,
-        "high": 1363.4599609375,
-        "low": 1334.280029296875,
-        "volume": 676200
+        "close": 466.6300048828125,
+        "open": 465.2799987792969,
+        "high": 466.8800048828125,
+        "low": 462.5799865722656,
+        "volume": 7264200
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 1351.898498766645,
-        "ema_26": 1372.4100214829225
+        "ema_12": 454.58027869904225,
+        "ema_26": 466.28440981551984
       },
       "momentum": {
-        "rsi_14": 46.99534899157131,
-        "macd": -20.511522716277568,
-        "macd_signal": -35.54109049741476,
-        "macd_histogram": 15.029567781137189,
+        "rsi_14": 50.148402012381716,
+        "macd": -11.704131116477583,
+        "macd_signal": -16.145969309789564,
+        "macd_histogram": 4.44183819331198,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -2625,230 +1965,10 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": -1.4996205563825638,
-        "roc_5d": -3.757255687681471,
-        "roc_20d": 3.1816990826365243,
-        "momentum_10": 97.530029296875
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "MU",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 760.1900024414062,
-        "open": 765.02001953125,
-        "high": 783.3499755859375,
-        "low": 755.280029296875,
-        "volume": 15601300
-      },
-      "moving_averages": {
-        "sma_20": 742.9830749511718,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 765.4242725783992,
-        "ema_26": 758.8177254542868
-      },
-      "momentum": {
-        "rsi_14": 49.93063863059948,
-        "macd": 6.606547124112353,
-        "macd_signal": -1.7599283617766375,
-        "macd_histogram": 8.36647548588899,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 838.4528390911937,
-        "bb_middle": 742.9830749511718,
-        "bb_lower": 647.51331081115,
-        "volatility_20d": 5.101768846392974
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": -1.405915002474556,
-        "roc_5d": -9.448369453791672,
-        "roc_20d": 26.43492764098232,
-        "momentum_10": 50.41998291015625
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "QUBT",
-      "category": "Quantum/Emerging Tech",
-      "price": {
-        "close": 5.539999961853027,
-        "open": 5.449999809265137,
-        "high": 5.599999904632568,
-        "low": 5.394999980926514,
-        "volume": 4669200
-      },
-      "moving_averages": {
-        "sma_20": NaN,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 5.59932086767567,
-        "ema_26": 5.632032355537041
-      },
-      "momentum": {
-        "rsi_14": 53.5324420022908,
-        "macd": -0.03271148786137168,
-        "macd_signal": -0.09724021257671095,
-        "macd_histogram": 0.06452872471533927,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": NaN,
-        "bb_middle": NaN,
-        "bb_lower": NaN,
-        "volatility_20d": NaN
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": NaN,
-        "roc_5d": 2.1951661677659384,
-        "roc_20d": 20.697162912500477,
-        "momentum_10": 0.019999980926513672
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "QQQ",
-      "category": "Market bull/bear indicator",
-      "price": {
-        "close": 680.8400268554688,
-        "open": 679.0499877929688,
-        "high": 683.489990234375,
-        "low": 678.5399780273438,
-        "volume": 18437100
-      },
-      "moving_averages": {
-        "sma_20": 657.8915008544922,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 664.5961086753055,
-        "ema_26": 664.2884720508193
-      },
-      "momentum": {
-        "rsi_14": 59.916305426409444,
-        "macd": 0.30763662448612195,
-        "macd_signal": -5.488439014107604,
-        "macd_histogram": 5.7960756385937255,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 688.9528298990982,
-        "bb_middle": 657.8915008544922,
-        "bb_lower": 626.8301718098861,
-        "volatility_20d": 1.9558855777276194
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.5286030532177133,
-        "roc_5d": 2.015315169813614,
-        "roc_20d": 7.39987612538775,
-        "momentum_10": 45.98004150390625
-      },
-      "signals": {
-        "golden_cross": false,
-        "death_cross": false,
-        "macd_bullish_cross": false,
-        "macd_bearish_cross": false,
-        "rsi_overbought": false,
-        "rsi_oversold": false,
-        "price_above_sma_200": false,
-        "high_volatility": false,
-        "low_volatility": false
-      }
-    },
-    {
-      "symbol": "NVDA",
-      "category": "AI bubble indicator",
-      "price": {
-        "close": 141.8300018310547,
-        "open": 140.02000427246094,
-        "high": 143.57000732421875,
-        "low": 139.8800048828125,
-        "volume": 116821500
-      },
-      "moving_averages": {
-        "sma_20": 137.77132415771484,
-        "sma_50": NaN,
-        "sma_200": NaN,
-        "ema_12": 137.33855665586069,
-        "ema_26": 145.85689712928286
-      },
-      "momentum": {
-        "rsi_14": 50.99777202366118,
-        "macd": -8.518340473422171,
-        "macd_signal": -12.143780355674965,
-        "macd_histogram": 3.6254398822527936,
-        "stochastic_k": null,
-        "stochastic_d": null
-      },
-      "volatility": {
-        "atr_14": NaN,
-        "bb_upper": 158.40781443911047,
-        "bb_middle": 137.77132415771484,
-        "bb_lower": 117.13483387631922,
-        "volatility_20d": 4.576596003483757
-      },
-      "trend": {
-        "adx": NaN,
-        "plus_di": null,
-        "minus_di": null
-      },
-      "performance": {
-        "roc_1d": 0.7243834174746722,
-        "roc_5d": 2.9469386896181726,
-        "roc_20d": -5.003349677168789,
-        "momentum_10": 15.530105590820312
+        "roc_1d": 1.3950182627360475,
+        "roc_5d": 5.744653320712656,
+        "roc_20d": -4.755779017674444,
+        "momentum_10": 25.029998779296875
       },
       "signals": {
         "golden_cross": false,
@@ -2918,27 +2038,27 @@
       }
     },
     {
-      "symbol": "TSM",
-      "category": "AI bubble indicator",
+      "symbol": "MA",
+      "category": "Payments/Fintech",
       "price": {
-        "close": 349.8500061035156,
-        "open": 339.5299987792969,
-        "high": 350.3500061035156,
-        "low": 338.9700012207031,
-        "volume": 8130100
+        "close": 683.52001953125,
+        "open": 675.780029296875,
+        "high": 684.2506103515625,
+        "low": 675.6849975585938,
+        "volume": 650680
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 347.4535795675883,
-        "ema_26": 358.1370099614203
+        "ema_12": 663.2271798672343,
+        "ema_26": 657.0064305397101
       },
       "momentum": {
-        "rsi_14": 46.90928578297032,
-        "macd": -10.683430393831998,
-        "macd_signal": -14.062586799467862,
-        "macd_histogram": 3.3791564056358645,
+        "rsi_14": 62.429902470005764,
+        "macd": 6.220749327524231,
+        "macd_signal": 5.56521414418942,
+        "macd_histogram": 0.6555351833348118,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -2955,10 +2075,65 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 0.7951856275737024,
-        "roc_5d": 4.934016949064102,
-        "roc_20d": 0.1861379936318519,
-        "momentum_10": 9.480010986328125
+        "roc_1d": 1.5073472960873469,
+        "roc_5d": 5.845734372648925,
+        "roc_20d": 3.5683515725776216,
+        "momentum_10": 20.17999267578125
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": true,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "GLD",
+      "category": "Precious Metals",
+      "price": {
+        "close": 332.44000244140625,
+        "open": 333.0,
+        "high": 334.1099853515625,
+        "low": 332.04998779296875,
+        "volume": 2932900
+      },
+      "moving_averages": {
+        "sma_20": 337.5749984741211,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 334.97590854014624,
+        "ema_26": 340.3170032269015
+      },
+      "momentum": {
+        "rsi_14": 44.486689972278434,
+        "macd": -5.341094686755241,
+        "macd_signal": -5.546185309012973,
+        "macd_histogram": 0.20509062225773178,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 350.15554950307916,
+        "bb_middle": 337.5749984741211,
+        "bb_lower": 324.9944474451631,
+        "volatility_20d": 1.92766392714077
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.7790970267864905,
+        "roc_5d": -1.9900350692576896,
+        "roc_20d": 4.87727645884426,
+        "momentum_10": -6.220001220703125
       },
       "signals": {
         "golden_cross": false,
@@ -2973,27 +2148,82 @@
       }
     },
     {
-      "symbol": "HWM",
-      "category": "Defense/Industrial Tech",
+      "symbol": "QQQ",
+      "category": "Market bull/bear indicator",
       "price": {
-        "close": 249.83999633789062,
-        "open": 247.9600067138672,
-        "high": 250.3699951171875,
-        "low": 246.98500061035156,
-        "volume": 609162
+        "close": 680.8400268554688,
+        "open": 679.0499877929688,
+        "high": 683.489990234375,
+        "low": 678.5399780273438,
+        "volume": 18437100
+      },
+      "moving_averages": {
+        "sma_20": 657.8915008544922,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 664.5961086753055,
+        "ema_26": 664.2884720508193
+      },
+      "momentum": {
+        "rsi_14": 59.916305426409444,
+        "macd": 0.30763662448612195,
+        "macd_signal": -5.488439014107604,
+        "macd_histogram": 5.7960756385937255,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 688.9528298990982,
+        "bb_middle": 657.8915008544922,
+        "bb_lower": 626.8301718098861,
+        "volatility_20d": 1.9558855777276194
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.5286030532177133,
+        "roc_5d": 2.015315169813614,
+        "roc_20d": 7.39987612538775,
+        "momentum_10": 45.98004150390625
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "SCHG",
+      "category": "Dividend Growth",
+      "price": {
+        "close": 33.72999954223633,
+        "open": 33.630001068115234,
+        "high": 33.81999969482422,
+        "low": 33.619998931884766,
+        "volume": 4083650
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 239.21046809151986,
-        "ema_26": 231.6395332980537
+        "ema_12": 32.7701606366063,
+        "ema_26": 32.815786211113455
       },
       "momentum": {
-        "rsi_14": 66.83559647837461,
-        "macd": 7.570934793466165,
-        "macd_signal": 5.932497297196051,
-        "macd_histogram": 1.6384374962701145,
+        "rsi_14": 57.442859456837525,
+        "macd": -0.045625574507155875,
+        "macd_signal": -0.32655663127098156,
+        "macd_histogram": 0.2809310567638257,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -3010,10 +2240,10 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 0.9006081022746137,
-        "roc_5d": 3.702473118354477,
-        "roc_20d": 18.368307987083355,
-        "momentum_10": 27.830001831054688
+        "roc_1d": 0.5664836658398009,
+        "roc_5d": 3.212971931625863,
+        "roc_20d": 5.935927702860955,
+        "momentum_10": 2.4099998474121094
       },
       "signals": {
         "golden_cross": false,
@@ -3028,27 +2258,27 @@
       }
     },
     {
-      "symbol": "VDE",
+      "symbol": "FENY",
       "category": "Energy Sector",
       "price": {
-        "close": 171.74000549316406,
-        "open": 170.25,
-        "high": 172.10000610351562,
-        "low": 170.5,
-        "volume": 127417
+        "close": 33.81999969482422,
+        "open": 33.540000915527344,
+        "high": 33.918399810791016,
+        "low": 33.59000015258789,
+        "volume": 575299
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 167.47005446338673,
-        "ema_26": 169.75912862647354
+        "ema_12": 32.99492700573992,
+        "ema_26": 33.44790725330484
       },
       "momentum": {
-        "rsi_14": 49.18863026906303,
-        "macd": -2.289074163086809,
-        "macd_signal": -3.1452047212453147,
-        "macd_histogram": 0.8561305581585055,
+        "rsi_14": 51.5496556851474,
+        "macd": -0.4529802475649234,
+        "macd_signal": -0.6216725021808683,
+        "macd_histogram": 0.16869225461594495,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -3065,10 +2295,725 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 0.857415271513795,
-        "roc_5d": 6.327390385319376,
-        "roc_20d": 1.850320523261928,
-        "momentum_10": 0.660003662109375
+        "roc_1d": 0.7747267905064081,
+        "roc_5d": 5.621484107830832,
+        "roc_20d": 1.959606758397281,
+        "momentum_10": 0.13000106811523438
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "ITA",
+      "category": "Defense/Industrial Tech",
+      "price": {
+        "close": 75.8499984741211,
+        "open": 75.4000015258789,
+        "high": 76.0,
+        "low": 75.12999725341797,
+        "volume": 705566
+      },
+      "moving_averages": {
+        "sma_20": 72.80122985839844,
+        "sma_50": 112.66409591674805,
+        "sma_200": NaN,
+        "ema_12": 73.8805261996348,
+        "ema_26": 81.93521514629636
+      },
+      "momentum": {
+        "rsi_14": 36.5438968121807,
+        "macd": -8.054688946661557,
+        "macd_signal": -11.886008856791124,
+        "macd_histogram": 3.831319910129567,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 75.77102575584715,
+        "bb_middle": 72.80122985839844,
+        "bb_lower": 69.83143396094974,
+        "volatility_20d": 1.516577155279899
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 1.2067366569380678,
+        "roc_5d": 6.083913949819708,
+        "roc_20d": 10.2951900198595,
+        "momentum_10": 3.4300003051757812
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "VGK",
+      "category": "International Equity",
+      "price": {
+        "close": 85.61000061035156,
+        "open": 85.05999755859375,
+        "high": 85.73999786376953,
+        "low": 84.91000366210938,
+        "volume": 1456200
+      },
+      "moving_averages": {
+        "sma_20": 84.85574989318847,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 84.30744604115517,
+        "ema_26": 84.9733250917862
+      },
+      "momentum": {
+        "rsi_14": 54.81407520255597,
+        "macd": -0.6658790506310197,
+        "macd_signal": -0.8201320475759954,
+        "macd_histogram": 0.15425299694497574,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 87.91201383819673,
+        "bb_middle": 84.85574989318847,
+        "bb_lower": 81.79948594818022,
+        "volatility_20d": 1.169726358488742
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 1.4036097314290563,
+        "roc_5d": 2.699136256628809,
+        "roc_20d": 2.428809206537519,
+        "momentum_10": 1.1500015258789062
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "^VIX",
+      "category": "Market volatility indicator",
+      "price": {
+        "close": 14.819999694824219,
+        "open": 15.680000305175781,
+        "high": 15.6899995803833,
+        "low": 14.6899995803833,
+        "volume": 0
+      },
+      "moving_averages": {
+        "sma_20": 20.918499851226805,
+        "sma_50": 21.383599967956542,
+        "sma_200": 18.720500059127808,
+        "ema_12": 19.332485603103216,
+        "ema_26": 20.787857293192125
+      },
+      "momentum": {
+        "rsi_14": 36.644737930500895,
+        "macd": -1.45537169008891,
+        "macd_signal": -0.42250408597520434,
+        "macd_histogram": -1.0328676041137057,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": 2.7655567861192485,
+        "bb_upper": 27.503195054181802,
+        "bb_middle": 20.918499851226805,
+        "bb_lower": 14.333804648271808,
+        "volatility_20d": 10.081126298290629
+      },
+      "trend": {
+        "adx": 19.5828051035028,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -5.484697663352001,
+        "roc_5d": -29.12482160224219,
+        "roc_20d": -44.70149210179719,
+        "momentum_10": -11.40999984741211
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "SOXX",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 141.75999450683594,
+        "open": 142.50999450683594,
+        "high": 143.8300018310547,
+        "low": 140.6699981689453,
+        "volume": 11293100
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 141.319519073055,
+        "ema_26": 164.60654582579062
+      },
+      "momentum": {
+        "rsi_14": 35.906499303328744,
+        "macd": -23.287026752735613,
+        "macd_signal": -33.84218174720937,
+        "macd_histogram": 10.555154994473753,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -0.9571790185420981,
+        "roc_5d": -4.718379036199982,
+        "roc_20d": 10.767300194132856,
+        "momentum_10": 13.019989013671875
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "FIX",
+      "category": "Defense/Industrial Tech",
+      "price": {
+        "close": 1191.3299560546875,
+        "open": 1207.1700439453125,
+        "high": 1209.050048828125,
+        "low": 1189.239990234375,
+        "volume": 105500
+      },
+      "moving_averages": {
+        "sma_20": 1166.6975036621093,
+        "sma_50": 1186.9762023925782,
+        "sma_200": NaN,
+        "ema_12": 1171.931156244931,
+        "ema_26": 1173.265831661538
+      },
+      "momentum": {
+        "rsi_14": 51.72136020622368,
+        "macd": -1.3346754166070696,
+        "macd_signal": -13.073756968044172,
+        "macd_histogram": 11.739081551437103,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 1266.2767347126753,
+        "bb_middle": 1166.6975036621093,
+        "bb_lower": 1067.1182726115433,
+        "volatility_20d": 3.8003308158553497
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.8533296130952328,
+        "roc_5d": -1.5372870191299293,
+        "roc_20d": 15.147177191470163,
+        "momentum_10": 112.739990234375
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "V",
+      "category": "Payments/Fintech",
+      "price": {
+        "close": 446.5849914550781,
+        "open": 442.5299987792969,
+        "high": 447.4049987792969,
+        "low": 442.0201110839844,
+        "volume": 1518106
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 432.32686199956134,
+        "ema_26": 427.0420181615776
+      },
+      "momentum": {
+        "rsi_14": 62.07635197789292,
+        "macd": 5.284843837983772,
+        "macd_signal": 4.333611432403054,
+        "macd_histogram": 0.9512324055807175,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 1.3215767221147257,
+        "roc_5d": 5.416149564077832,
+        "roc_20d": 5.229853681884289,
+        "momentum_10": 16.074981689453125
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "MGK",
+      "category": "Market bull/bear indicator",
+      "price": {
+        "close": 85.43000030517578,
+        "open": 85.08999633789062,
+        "high": 85.54000091552734,
+        "low": 85.0,
+        "volume": 589000
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 82.88199576558638,
+        "ema_26": 83.13536318675091
+      },
+      "momentum": {
+        "rsi_14": 52.33496600416383,
+        "macd": -0.25336742116452626,
+        "macd_signal": -1.043422371280924,
+        "macd_histogram": 0.7900549501163978,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.7785816777702514,
+        "roc_5d": 3.582906196696567,
+        "roc_20d": 6.375299342832763,
+        "momentum_10": 6.650001525878906
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "NQ=F",
+      "category": "Market bull/bear indicator",
+      "price": {
+        "close": 28272.5,
+        "open": 28215.25,
+        "high": 28389.5,
+        "low": 28057.75,
+        "volume": 427268
+      },
+      "moving_averages": {
+        "sma_20": 27188.4,
+        "sma_50": 27721.7,
+        "sma_200": NaN,
+        "ema_12": 27580.904372202538,
+        "ema_26": 27441.925097220035
+      },
+      "momentum": {
+        "rsi_14": 58.541328669014206,
+        "macd": 138.97927498250283,
+        "macd_signal": -105.35682330915841,
+        "macd_histogram": 244.33609829166124,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 28734.153419857175,
+        "bb_middle": 27188.4,
+        "bb_lower": 25642.646580142828,
+        "volatility_20d": 1.7743098733118534
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.4485499844561813,
+        "roc_5d": 0.5208703690535499,
+        "roc_20d": 4.843046001520412,
+        "momentum_10": 2223.25
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "AMD",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 481.1000061035156,
+        "open": 484.70001220703125,
+        "high": 492.1700134277344,
+        "low": 478.0299987792969,
+        "volume": 9152000
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 472.08105014623703,
+        "ema_26": 472.10764800707324
+      },
+      "momentum": {
+        "rsi_14": 54.237839483615886,
+        "macd": -0.026597860836204745,
+        "macd_signal": -8.822217803180772,
+        "macd_histogram": 8.795619942344567,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -1.337104523801358,
+        "roc_5d": -5.142156029198386,
+        "roc_20d": 18.488783476568706,
+        "momentum_10": 73.64999389648438
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "MU",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 760.1900024414062,
+        "open": 765.02001953125,
+        "high": 783.3499755859375,
+        "low": 755.280029296875,
+        "volume": 15601300
+      },
+      "moving_averages": {
+        "sma_20": 742.9830749511718,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 765.4242725783992,
+        "ema_26": 758.8177254542868
+      },
+      "momentum": {
+        "rsi_14": 49.93063863059948,
+        "macd": 6.606547124112353,
+        "macd_signal": -1.7599283617766375,
+        "macd_histogram": 8.36647548588899,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 838.4528390911937,
+        "bb_middle": 742.9830749511718,
+        "bb_lower": 647.51331081115,
+        "volatility_20d": 5.101768846392974
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -1.405915002474556,
+        "roc_5d": -9.448369453791672,
+        "roc_20d": 26.43492764098232,
+        "momentum_10": 50.41998291015625
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "LRCX",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 179.0500030517578,
+        "open": 180.64999389648438,
+        "high": 181.6999969482422,
+        "low": 177.36000061035156,
+        "volume": 3762400
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 185.88378148982454,
+        "ema_26": 195.9999570347923
+      },
+      "momentum": {
+        "rsi_14": 40.324090046741205,
+        "macd": -10.116175544967746,
+        "macd_signal": -11.74479039067701,
+        "macd_histogram": 1.628614845709265,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": -1.2301388694590742,
+        "roc_5d": -9.476981364906202,
+        "roc_20d": -3.2214429663462885,
+        "momentum_10": 1.1800079345703125
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "CRWD",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 259.6400146484375,
+        "open": 259.0,
+        "high": 262.79998779296875,
+        "low": 258.0199890136719,
+        "volume": 3407400
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 247.0174545143898,
+        "ema_26": 242.51283532743693
+      },
+      "momentum": {
+        "rsi_14": 52.10687463749208,
+        "macd": 4.50461918695288,
+        "macd_signal": 1.9632347585806982,
+        "macd_histogram": 2.5413844283721816,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.9997305212573693,
+        "roc_5d": 7.689758637733823,
+        "roc_20d": 24.051605763345883,
+        "momentum_10": 25.07000732421875
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": false,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "VOO",
+      "category": "Market bull/bear indicator",
+      "price": {
+        "close": 680.6799926757812,
+        "open": 677.3599853515625,
+        "high": 680.8300170898438,
+        "low": 677.02001953125,
+        "volume": 4309500
+      },
+      "moving_averages": {
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 665.6198715637901,
+        "ema_26": 667.7868917139423
+      },
+      "momentum": {
+        "rsi_14": 55.28167605982533,
+        "macd": -2.1670201501522115,
+        "macd_signal": -6.326735971723316,
+        "macd_histogram": 4.159715821571105,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": NaN,
+        "bb_middle": NaN,
+        "bb_lower": NaN,
+        "volatility_20d": NaN
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.7832478882734639,
+        "roc_5d": 2.985094198405114,
+        "roc_20d": 3.310212594324402,
+        "momentum_10": 33.95001220703125
       },
       "signals": {
         "golden_cross": false,
@@ -3138,27 +3083,27 @@
       }
     },
     {
-      "symbol": "V",
-      "category": "Payments/Fintech",
+      "symbol": "AAPL",
+      "category": "AI bubble indicator",
       "price": {
-        "close": 446.5849914550781,
-        "open": 442.5299987792969,
-        "high": 447.4049987792969,
-        "low": 442.0201110839844,
-        "volume": 1518106
+        "close": 345.6700134277344,
+        "open": 343.5799865722656,
+        "high": 345.8299865722656,
+        "low": 342.6000061035156,
+        "volume": 12929900
       },
       "moving_averages": {
         "sma_20": NaN,
         "sma_50": NaN,
         "sma_200": NaN,
-        "ema_12": 432.32686199956134,
-        "ema_26": 427.0420181615776
+        "ema_12": 341.37531992348954,
+        "ema_26": 343.4587906766249
       },
       "momentum": {
-        "rsi_14": 62.07635197789292,
-        "macd": 5.284843837983772,
-        "macd_signal": 4.333611432403054,
-        "macd_histogram": 0.9512324055807175,
+        "rsi_14": 57.67719554231861,
+        "macd": -2.083470753135373,
+        "macd_signal": -2.2934198728930304,
+        "macd_histogram": 0.2099491197576575,
         "stochastic_k": null,
         "stochastic_d": null
       },
@@ -3175,17 +3120,72 @@
         "minus_di": null
       },
       "performance": {
-        "roc_1d": 1.3215767221147257,
-        "roc_5d": 5.416149564077832,
-        "roc_20d": 5.229853681884289,
-        "momentum_10": 16.074981689453125
+        "roc_1d": 0.946184861505639,
+        "roc_5d": 5.157236639815332,
+        "roc_20d": -2.786988446695726,
+        "momentum_10": 4.240020751953125
+      },
+      "signals": {
+        "golden_cross": false,
+        "death_cross": false,
+        "macd_bullish_cross": true,
+        "macd_bearish_cross": false,
+        "rsi_overbought": false,
+        "rsi_oversold": false,
+        "price_above_sma_200": false,
+        "high_volatility": false,
+        "low_volatility": false
+      }
+    },
+    {
+      "symbol": "META",
+      "category": "AI bubble indicator",
+      "price": {
+        "close": 736.8900146484375,
+        "open": 731.77001953125,
+        "high": 744.6400146484375,
+        "low": 729.510009765625,
+        "volume": 5385100
+      },
+      "moving_averages": {
+        "sma_20": 673.4752410888672,
+        "sma_50": NaN,
+        "sma_200": NaN,
+        "ema_12": 700.6384471973462,
+        "ema_26": 675.9937872069966
+      },
+      "momentum": {
+        "rsi_14": 71.29909028638971,
+        "macd": 24.644659990349624,
+        "macd_signal": 15.775087678834527,
+        "macd_histogram": 8.869572311515096,
+        "stochastic_k": null,
+        "stochastic_d": null
+      },
+      "volatility": {
+        "atr_14": NaN,
+        "bb_upper": 747.7843216442494,
+        "bb_middle": 673.4752410888672,
+        "bb_lower": 599.1661605334849,
+        "volatility_20d": 3.198926291778467
+      },
+      "trend": {
+        "adx": NaN,
+        "plus_di": null,
+        "minus_di": null
+      },
+      "performance": {
+        "roc_1d": 0.9134294066060589,
+        "roc_5d": 4.701623675674549,
+        "roc_20d": 29.07740470854534,
+        "momentum_10": 90.71002197265625
       },
       "signals": {
         "golden_cross": false,
         "death_cross": false,
         "macd_bullish_cross": false,
         "macd_bearish_cross": false,
-        "rsi_overbought": false,
+        "rsi_overbought": true,
         "rsi_oversold": false,
         "price_above_sma_200": false,
         "high_volatility": false,
